@@ -1,0 +1,17 @@
+test_delay_after_fall (test_rapid_capture.Capture.test_delay_after_fall) ... ok
+test_delay_invalid (test_rapid_capture.Capture.test_delay_invalid) ... ok
+test_delay_ratio_not_subtraction (test_rapid_capture.Capture.test_delay_ratio_not_subtraction) ... ok
+test_discovery_archive (test_rapid_capture.Capture.test_discovery_archive) ... ok
+test_empty (test_rapid_capture.Capture.test_empty) ... ok
+test_full_capture (test_rapid_capture.Capture.test_full_capture) ... ok
+test_invalid_inputs (test_rapid_capture.Capture.test_invalid_inputs) ... ok
+test_missing_matched_pairs (test_rapid_capture.Capture.test_missing_matched_pairs) ... ok
+test_negative_not_attenuated (test_rapid_capture.Capture.test_negative_not_attenuated) ... ok
+test_partial_capture (test_rapid_capture.Capture.test_partial_capture) ... ok
+test_retention_and_rescue (test_rapid_capture.Capture.test_retention_and_rescue) ... ok
+test_zero_and_target (test_rapid_capture.Capture.test_zero_and_target) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.113s
+
+OK
