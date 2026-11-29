@@ -1,0 +1,13 @@
+test_constant (test_rapid_rank.RapidRank.test_constant) ... ok
+test_discovery (test_rapid_rank.RapidRank.test_discovery) ... ok
+test_fixed_reference (test_rapid_rank.RapidRank.test_fixed_reference) ... ok
+test_fixed_target (test_rapid_rank.RapidRank.test_fixed_target) ... ok
+test_membership (test_rapid_rank.RapidRank.test_membership) ... ok
+test_nonfinite (test_rapid_rank.RapidRank.test_nonfinite) ... ok
+test_symmetric_identity (test_rapid_rank.RapidRank.test_symmetric_identity) ... ok
+test_unrankable (test_rapid_rank.RapidRank.test_unrankable) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.025s
+
+OK

@@ -1,0 +1,283 @@
+{
+  "version": "SL-RP-002-E01-v0.1",
+  "classification": "DESCRIPTIVE_REPLAY_ONLY",
+  "session_sha256": "6f36904a8fa994b9c5cb40c54c680793dcf9f83b4f8a1d876c6c3ac38ac789e2",
+  "scan_sha256": {
+    "8": "e42c5f1aab5f5a7e6c99f7fb71cdb1b8b56da411936e820848160fc11e14d828",
+    "9": "5ac9e4a61a76e82bf94467603d09332f4ca92967ec9345224b4efdd5e95f2250",
+    "10": "a801ffdc4891e92b4bc77fad598be068837df428b1278eb155c94814073c8485",
+    "11": "498cd860c3520d07241f3bf526449b48bdb269e2a56df9fd372164ecbe7ba98e"
+  },
+  "skipped_slots": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "notes": [
+    "Recorded rounded metrics, not original full-precision inputs.",
+    "Reference distribution includes target itself; own/reference decomposition is algebraic, not causal.",
+    "Membership contrast is the difference of full-minus-common scores at each endpoint, not a causal effect of entry/exit.",
+    "Unrankable slots and gaps are not compared.",
+    "No outcome data, no thresholds changed, no predictive claim."
+  ],
+  "pairs": [
+    {
+      "valid_before": 29,
+      "valid_after": 22,
+      "common": 20,
+      "entered": [
+        "ONDO/USD",
+        "POL/USD"
+      ],
+      "departed": [
+        "AAVE/USD",
+        "AVAX/USD",
+        "BONK/USD",
+        "DOT/USD",
+        "FIL/USD",
+        "LDO/USD",
+        "SHIB/USD",
+        "SKY/USD",
+        "TRUMP/USD"
+      ],
+      "reconstruction_max_component_error": 0.0005093171788435047,
+      "slot_before": 8,
+      "slot_after": 9,
+      "LINK": {
+        "symbol": "LINK/USD",
+        "score_before": 4.6899,
+        "score_after": 5.4064,
+        "common_score_before": 5.401411209530362,
+        "common_score_after": 5.374174223676414,
+        "factors": {
+          "rs_universe": {
+            "own_matched": 0.29783081216094714,
+            "reference_matched": -0.8540928899388376,
+            "membership_contrast": 0.10277141916543453,
+            "full_own": 0.25863937541860593,
+            "full_reference": -0.7121300340310619,
+            "reconstructed_delta": -0.45349065861245597,
+            "recorded_delta": -0.4535
+          },
+          "momentum": {
+            "own_matched": 1.8444855638911113,
+            "reference_matched": -1.5899343747530104,
+            "membership_contrast": 0.05555195896062548,
+            "full_own": 1.9188152207561773,
+            "full_reference": -1.6087120726574509,
+            "reconstructed_delta": 0.3101031480987264,
+            "recorded_delta": 0.3104
+          },
+          "acceleration": {
+            "own_matched": 0.72546734394323,
+            "reference_matched": -0.42767425802722037,
+            "membership_contrast": 0.19639057851826813,
+            "full_own": 0.6589401240735935,
+            "full_reference": -0.16475645963931573,
+            "reconstructed_delta": 0.49418366443427775,
+            "recorded_delta": 0.4942000000000001
+          },
+          "log_relvol": {
+            "own_matched": 0.0,
+            "reference_matched": 0.000754383780029122,
+            "membership_contrast": -0.006877012299510488,
+            "full_own": 0.0,
+            "full_reference": -0.006122628519481366,
+            "reconstructed_delta": -0.006122628519481366,
+            "recorded_delta": -0.006199999999999983
+          },
+          "cost_burden": {
+            "own_matched": 0.206920162809332,
+            "reference_matched": -0.2309937297195297,
+            "membership_contrast": 0.3956904329383485,
+            "full_own": 0.17773585692827343,
+            "full_reference": 0.19388100909987738,
+            "reconstructed_delta": 0.3716168660281508,
+            "recorded_delta": 0.37160000000000004
+          }
+        },
+        "totals": {
+          "own_matched": 3.0747038828046205,
+          "reference_matched": -3.101940868658569,
+          "membership_contrast": 0.7435273772831661,
+          "full_own": 3.0141305771766502,
+          "full_reference": -2.2978401857474324,
+          "reconstructed_delta": 0.7162903914292176,
+          "recorded_delta": 0.7165000000000001,
+          "rounding_residual": 0.00020960857078256012
+        }
+      },
+      "opposite_sign_count": 5
+    },
+    {
+      "valid_before": 22,
+      "valid_after": 28,
+      "common": 20,
+      "entered": [
+        "AAVE/USD",
+        "AVAX/USD",
+        "BONK/USD",
+        "DOT/USD",
+        "FIL/USD",
+        "LDO/USD",
+        "SHIB/USD",
+        "YFI/USD"
+      ],
+      "departed": [
+        "CRV/USD",
+        "HYPE/USD"
+      ],
+      "reconstruction_max_component_error": 0.0005253028550809002,
+      "slot_before": 9,
+      "slot_after": 10,
+      "LINK": {
+        "symbol": "LINK/USD",
+        "score_before": 5.4064,
+        "score_after": 6.6213,
+        "common_score_before": 6.746370134241095,
+        "common_score_after": 6.129601365698246,
+        "factors": {
+          "rs_universe": {
+            "own_matched": 0.5227114060091647,
+            "reference_matched": -0.3911075212794364,
+            "membership_contrast": 0.40726158334642804,
+            "full_own": 0.4948573823123536,
+            "full_reference": 0.04400808576380272,
+            "reconstructed_delta": 0.5388654680761563,
+            "recorded_delta": 0.5385
+          },
+          "momentum": {
+            "own_matched": -0.19646071434442836,
+            "reference_matched": -0.3408721856122099,
+            "membership_contrast": 1.293320782025667,
+            "full_own": -0.1819728673675589,
+            "full_reference": 0.9379607494365876,
+            "reconstructed_delta": 0.7559878820690287,
+            "recorded_delta": 0.7555999999999998
+          },
+          "acceleration": {
+            "own_matched": -0.1984904100845848,
+            "reference_matched": -0.0065066934360016315,
+            "membership_contrast": 0.1737059857172314,
+            "full_own": -0.211447079539408,
+            "full_reference": 0.18015596173605297,
+            "reconstructed_delta": -0.03129111780335503,
+            "recorded_delta": -0.031200000000000117
+          },
+          "log_relvol": {
+            "own_matched": 0.0,
+            "reference_matched": -0.00015510126997578255,
+            "membership_contrast": 0.0030654041300760826,
+            "full_own": 0.0,
+            "full_reference": 0.0029103028601003,
+            "reconstructed_delta": 0.0029103028601003,
+            "recorded_delta": 0.0030000000000000027
+          },
+          "cost_burden": {
+            "own_matched": -0.04591707172543191,
+            "reference_matched": 0.04002952320005415,
+            "membership_contrast": -0.04519052954368541,
+            "full_own": -0.04361103771876362,
+            "full_reference": -0.0074670403502995475,
+            "reconstructed_delta": -0.05107807806906317,
+            "recorded_delta": -0.050999999999999934
+          }
+        },
+        "totals": {
+          "own_matched": 0.0818432098547196,
+          "reference_matched": -0.6986119783975695,
+          "membership_contrast": 1.832163225675717,
+          "full_own": 0.057826397686623066,
+          "full_reference": 1.157568059446244,
+          "reconstructed_delta": 1.215394457132867,
+          "recorded_delta": 1.2148999999999996,
+          "rounding_residual": -0.000494457132867332
+        }
+      },
+      "opposite_sign_count": 3
+    },
+    {
+      "valid_before": 28,
+      "valid_after": 31,
+      "common": 28,
+      "entered": [
+        "HYPE/USD",
+        "SKY/USD",
+        "TRUMP/USD"
+      ],
+      "departed": [],
+      "reconstruction_max_component_error": 0.0005253028550809002,
+      "slot_before": 10,
+      "slot_after": 11,
+      "LINK": {
+        "symbol": "LINK/USD",
+        "score_before": 6.6213,
+        "score_after": 3.796,
+        "common_score_before": 6.6215928494345,
+        "common_score_after": 5.891051671109753,
+        "factors": {
+          "rs_universe": {
+            "own_matched": 0.36813504614991605,
+            "reference_matched": -0.6397660682112021,
+            "membership_contrast": -0.5133919717178762,
+            "full_own": 0.31020451021718665,
+            "full_reference": -1.0952275039963488,
+            "reconstructed_delta": -0.7850229937791623,
+            "recorded_delta": -0.7847
+          },
+          "momentum": {
+            "own_matched": 0.1768395193583263,
+            "reference_matched": -0.46520271226170706,
+            "membership_contrast": -1.2547456639072652,
+            "full_own": 0.1379384583841956,
+            "full_reference": -1.6810473151948415,
+            "reconstructed_delta": -1.543108856810646,
+            "recorded_delta": -1.5425999999999997
+          },
+          "acceleration": {
+            "own_matched": 0.11123039078289276,
+            "reference_matched": -0.27129306441794754,
+            "membership_contrast": -0.06141959317942525,
+            "full_own": 0.10909686902758242,
+            "full_reference": -0.33057913584206244,
+            "reconstructed_delta": -0.22148226681448002,
+            "recorded_delta": -0.22139999999999982
+          },
+          "log_relvol": {
+            "own_matched": 0.0,
+            "reference_matched": -0.00012885923857144932,
+            "membership_contrast": 0.0100730280083359,
+            "full_own": 0.0,
+            "full_reference": 0.00994416876976445,
+            "reconstructed_delta": 0.00994416876976445,
+            "recorded_delta": 0.009899999999999992
+          },
+          "cost_burden": {
+            "own_matched": -0.00022268677991255093,
+            "reference_matched": -0.010132743706541825,
+            "membership_contrast": -0.27614123437412086,
+            "full_own": -0.00020999594413256828,
+            "full_reference": -0.28628666891644267,
+            "reconstructed_delta": -0.28649666486057523,
+            "recorded_delta": -0.2865000000000001
+          }
+        },
+        "totals": {
+          "own_matched": 0.6559822695112225,
+          "reference_matched": -1.38652344783597,
+          "membership_contrast": -2.0956254351703514,
+          "full_own": 0.557029841684832,
+          "full_reference": -3.383196455179931,
+          "reconstructed_delta": -2.826166613495099,
+          "recorded_delta": -2.8252999999999995,
+          "rounding_residual": 0.000866613495099422
+        }
+      },
+      "opposite_sign_count": 17
+    }
+  ]
+}
