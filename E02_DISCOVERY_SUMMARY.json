@@ -1,0 +1,748 @@
+{
+  "experiment": "SL-RP-002-E02-v0.1",
+  "mode": "RETROSPECTIVE_DISCOVERY_ONLY",
+  "authority": "NONE",
+  "session_sha256": "6f36904a8fa994b9c5cb40c54c680793dcf9f83b4f8a1d876c6c3ac38ac789e2",
+  "scan_sha256": [
+    "82e66f7e8917900373ff5abad0d7a557e2861f6d525f7b39704337ab551d67f5",
+    "a2915bbe04c43551d46ff3ab55405385e1d23a5917b483ffa310d753e0528626",
+    "7808b4d15de3d7c85d634ec08aa28fc64a2bff168c6c70b7d975ebc2b519eb9f",
+    "3ff7f9f9f9f30eab0bea8000e89aa108a9ba7bddf88b05f61ab9b9b6a07fea8d",
+    "7171fc07f073b9605fd8eea7aacaa86d68a123658427b351bfdc1118cf4453bd",
+    "32d9618a16987feee84dc66ffcde2304f671dd737f8a09ded84d700759252835",
+    "71bdc5baeddf8f7f8f86c9326ad9cb335dbb846599ad13a61162fdf101b6b8ae",
+    "e42c5f1aab5f5a7e6c99f7fb71cdb1b8b56da411936e820848160fc11e14d828",
+    "5ac9e4a61a76e82bf94467603d09332f4ca92967ec9345224b4efdd5e95f2250",
+    "a801ffdc4891e92b4bc77fad598be068837df428b1278eb155c94814073c8485",
+    "498cd860c3520d07241f3bf526449b48bdb269e2a56df9fd372164ecbe7ba98e"
+  ],
+  "outcome_sha256": {
+    "999de8f410956af5b27f8390d386afb1429d7dd643f5be122c955610c1507d89": "42a6be0d40babbffec3a1a3de655e056821f9b698fe2c5effca69dd8f1e6cfd3",
+    "75b43da0911501d35dc7243fc65023c60ea9734e4b68ff966db988bfcaf4378f": "e81995f168be808a9ae05ab793981eca272365a21ae495dc69d9e0939f021bf3",
+    "5831f08a6eb1596260ff6892b74478180686d3da7ae88b4bb03f82a9861f4cd7": "e6cbaa5868590b6b64929d128bbb85c3dcb12784a2610d282cc464707038d5c4",
+    "6e6d8421b0be7144119eb2468620f4dc62da0f62256b3c30f060c8adedf03a88": "ee902038733e2b23b0575d1544c63b1edd5ee37c1f90515ff960c2eba7bf79f3",
+    "6441cba071e84338c78f170d6e67caf7a344cfc234de0f81a3051bc71c9c017c": "50c5f897a55a11c00ca6b4692cdb2e8d18ac474e808040bee05c8a41c2526a7b",
+    "5d097e7a47312f3d408e657a1e9a4923e46538a422fe1800eed6ab26140bf5a6": "744ff95570fc5b96b1feab749a53802c7c5853cfb8f1ada4a1b208853720efbf",
+    "ed87e75d1045355413815fe461949fbbb9dce22f26418cbb72bb3bfcba161c3f": "a125e7c72144b07a3a96ffceeb92ad11f1ddfed8c4602af73e7eeaf5c6e3e827",
+    "f81e14fe0d75405dd4f651cfbf3534eb2794234fed4df5e23864d5fb94de93e3": "239d9d30052c3439c415594e3f4293bdb90c5fd3d423a07af3c7f22b0e781aa1",
+    "b9a814cea3d2dbc54fc6f35dc94ae2452e98ad4d28a5b2bd0dcbc77ce311e4d0": "fbf1270c98d3ff4b93f0fe70b5343f9284c306e6c4ab079125090c5c9f8267b3",
+    "1d92073e1f88786278be43688063bdb9bf8a13759676942055822b8b9892b6b4": "1ff24af77d05b42636460db908a3f6c7541ed8f3173738ff6841fa19c621a85f",
+    "5a40f056024d88531657eef1974769e7ede43df570c3e02ee05a7322394b8303": "49a7390f2cd8f8b2d0c7e1360dd3bd0f516b0377cd689f5a128f31028567b3d2"
+  },
+  "verified_files": {
+    "scans": 34,
+    "outcomes": 11
+  },
+  "slots": [
+    {
+      "slot": 1,
+      "evaluated": false,
+      "valid": 16
+    },
+    {
+      "slot": 2,
+      "evaluated": false,
+      "valid": 17
+    },
+    {
+      "slot": 3,
+      "evaluated": false,
+      "valid": 11
+    },
+    {
+      "slot": 4,
+      "evaluated": false,
+      "valid": 15
+    },
+    {
+      "slot": 5,
+      "evaluated": false,
+      "valid": 15
+    },
+    {
+      "slot": 6,
+      "evaluated": false,
+      "valid": 14
+    },
+    {
+      "slot": 7,
+      "evaluated": false,
+      "valid": 13
+    },
+    {
+      "slot": 8,
+      "evaluated": true,
+      "valid": 29
+    },
+    {
+      "slot": 9,
+      "evaluated": true,
+      "valid": 22
+    },
+    {
+      "slot": 10,
+      "evaluated": true,
+      "valid": 28
+    },
+    {
+      "slot": 11,
+      "evaluated": true,
+      "valid": 31
+    }
+  ],
+  "records": 211,
+  "evaluated": 110,
+  "unevaluated": 101,
+  "all_outcomes": {
+    "5": {
+      "n": 211,
+      "positive": 2,
+      "median_bps": -67.79,
+      "mean_bps": -66.75
+    },
+    "15": {
+      "n": 211,
+      "positive": 12,
+      "median_bps": -59.35,
+      "mean_bps": -57.59
+    },
+    "30": {
+      "n": 211,
+      "positive": 3,
+      "median_bps": -82.95,
+      "mean_bps": -81.88
+    }
+  },
+  "evaluated_outcomes": {
+    "5": {
+      "n": 110,
+      "positive": 0,
+      "median_bps": -67.87,
+      "mean_bps": -67.55
+    },
+    "15": {
+      "n": 110,
+      "positive": 4,
+      "median_bps": -67.78,
+      "mean_bps": -64.4
+    },
+    "30": {
+      "n": 110,
+      "positive": 0,
+      "median_bps": -95.71,
+      "mean_bps": -95.75
+    }
+  },
+  "unevaluated_outcomes": {
+    "5": {
+      "n": 101,
+      "positive": 2,
+      "median_bps": -66.89,
+      "mean_bps": -65.88
+    },
+    "15": {
+      "n": 101,
+      "positive": 8,
+      "median_bps": -50.09,
+      "mean_bps": -50.18
+    },
+    "30": {
+      "n": 101,
+      "positive": 3,
+      "median_bps": -64.12,
+      "mean_bps": -66.78
+    }
+  },
+  "gate_failure_counts": {
+    "spread": 28,
+    "liquidity": 50,
+    "burden": 108
+  },
+  "failure_groups": {
+    "burden": {
+      "records": 47,
+      "setup_present": 11,
+      "outcomes": {
+        "5": {
+          "n": 47,
+          "positive": 0,
+          "median_bps": -67.23,
+          "mean_bps": -66.14
+        },
+        "15": {
+          "n": 47,
+          "positive": 4,
+          "median_bps": -61.94,
+          "mean_bps": -54.82
+        },
+        "30": {
+          "n": 47,
+          "positive": 0,
+          "median_bps": -90.61,
+          "mean_bps": -91.22
+        }
+      }
+    },
+    "burden+liquidity": {
+      "records": 33,
+      "setup_present": 11,
+      "outcomes": {
+        "5": {
+          "n": 33,
+          "positive": 0,
+          "median_bps": -49.29,
+          "mean_bps": -49.11
+        },
+        "15": {
+          "n": 33,
+          "positive": 0,
+          "median_bps": -50.0,
+          "mean_bps": -50.71
+        },
+        "30": {
+          "n": 33,
+          "positive": 0,
+          "median_bps": -77.59,
+          "mean_bps": -74.52
+        }
+      }
+    },
+    "burden+liquidity+spread": {
+      "records": 15,
+      "setup_present": 3,
+      "outcomes": {
+        "5": {
+          "n": 15,
+          "positive": 0,
+          "median_bps": -88.78,
+          "mean_bps": -96.34
+        },
+        "15": {
+          "n": 15,
+          "positive": 0,
+          "median_bps": -93.85,
+          "mean_bps": -98.03
+        },
+        "30": {
+          "n": 15,
+          "positive": 0,
+          "median_bps": -119.2,
+          "mean_bps": -121.56
+        }
+      }
+    },
+    "burden+spread": {
+      "records": 13,
+      "setup_present": 1,
+      "outcomes": {
+        "5": {
+          "n": 13,
+          "positive": 0,
+          "median_bps": -88.41,
+          "mean_bps": -86.21
+        },
+        "15": {
+          "n": 13,
+          "positive": 0,
+          "median_bps": -84.89,
+          "mean_bps": -84.16
+        },
+        "30": {
+          "n": 13,
+          "positive": 0,
+          "median_bps": -119.17,
+          "mean_bps": -122.72
+        }
+      }
+    },
+    "liquidity": {
+      "records": 2,
+      "setup_present": 0,
+      "outcomes": {
+        "5": {
+          "n": 2,
+          "positive": 0,
+          "median_bps": -67.65,
+          "mean_bps": -67.65
+        },
+        "15": {
+          "n": 2,
+          "positive": 0,
+          "median_bps": -134.58,
+          "mean_bps": -134.58
+        },
+        "30": {
+          "n": 2,
+          "positive": 0,
+          "median_bps": -183.84,
+          "mean_bps": -183.84
+        }
+      }
+    }
+  },
+  "pressure_bands": {
+    "<=1": {
+      "records": 0,
+      "outcomes": {
+        "5": {
+          "n": 0,
+          "positive": 0,
+          "median_bps": null,
+          "mean_bps": null
+        },
+        "15": {
+          "n": 0,
+          "positive": 0,
+          "median_bps": null,
+          "mean_bps": null
+        },
+        "30": {
+          "n": 0,
+          "positive": 0,
+          "median_bps": null,
+          "mean_bps": null
+        }
+      }
+    },
+    "(1,1.25]": {
+      "records": 1,
+      "outcomes": {
+        "5": {
+          "n": 1,
+          "positive": 0,
+          "median_bps": -68.19,
+          "mean_bps": -68.19
+        },
+        "15": {
+          "n": 1,
+          "positive": 0,
+          "median_bps": -65.74,
+          "mean_bps": -65.74
+        },
+        "30": {
+          "n": 1,
+          "positive": 0,
+          "median_bps": -158.64,
+          "mean_bps": -158.64
+        }
+      }
+    },
+    "(1.25,2]": {
+      "records": 19,
+      "outcomes": {
+        "5": {
+          "n": 19,
+          "positive": 0,
+          "median_bps": -64.13,
+          "mean_bps": -62.02
+        },
+        "15": {
+          "n": 19,
+          "positive": 4,
+          "median_bps": -59.82,
+          "mean_bps": -47.52
+        },
+        "30": {
+          "n": 19,
+          "positive": 0,
+          "median_bps": -109.88,
+          "mean_bps": -93.76
+        }
+      }
+    },
+    ">2_or_unbounded": {
+      "records": 90,
+      "outcomes": {
+        "5": {
+          "n": 90,
+          "positive": 0,
+          "median_bps": -68.58,
+          "mean_bps": -68.71
+        },
+        "15": {
+          "n": 90,
+          "positive": 0,
+          "median_bps": -68.78,
+          "mean_bps": -67.94
+        },
+        "30": {
+          "n": 90,
+          "positive": 0,
+          "median_bps": -92.2,
+          "mean_bps": -95.48
+        }
+      }
+    }
+  },
+  "binding_counts": {
+    "burden": 67,
+    "liquidity": 43
+  },
+  "transition_summary": {
+    "matched": 68,
+    "binding_changed": 2,
+    "failure_set_changed": 3,
+    "pressure_improved": 38,
+    "pressure_worsened": 30
+  },
+  "limitations": [
+    "Recorded rounded metrics; canonical failure reasons used only in rankable slots.",
+    "Pressure ratios are descriptive diagnostics, not alternate gates or scores.",
+    "Old I7 outcome format lacks explicit per-outcome provenance; comparison record start and RAW_CLOSE parent checked, not independent feed authentication.",
+    "Repeated instruments and horizons overlap; no independent samples, causal claim or executed P&L."
+  ],
+  "selected_examples": [
+    {
+      "slot": 8,
+      "symbol": "BTC/USD",
+      "evaluated": true,
+      "failures": [
+        "burden",
+        "liquidity"
+      ],
+      "setup": true,
+      "pressures": {
+        "spread": 0.07313011999999999,
+        "liquidity": 33.701757009085,
+        "burden": 4.020191
+      },
+      "binding": [
+        "liquidity"
+      ],
+      "peak_pressure": 33.701757009085,
+      "net_bps": {
+        "5": -45.16,
+        "15": -38.02,
+        "30": -53.25
+      },
+      "gross_bps": {
+        "5": 8.49,
+        "15": 15.64,
+        "30": 0.4
+      },
+      "cost_bps": 53.656506
+    },
+    {
+      "slot": 8,
+      "symbol": "LINK/USD",
+      "evaluated": true,
+      "failures": [
+        "burden"
+      ],
+      "setup": true,
+      "pressures": {
+        "spread": 0.47935504,
+        "liquidity": 0.188406074249515,
+        "burden": 1.82909
+      },
+      "binding": [
+        "burden"
+      ],
+      "peak_pressure": 1.82909,
+      "net_bps": {
+        "5": -48.15,
+        "15": 29.16,
+        "30": -17.64
+      },
+      "gross_bps": {
+        "5": 25.82,
+        "15": 103.13,
+        "30": 56.32
+      },
+      "cost_bps": 73.967752
+    },
+    {
+      "slot": 8,
+      "symbol": "SKY/USD",
+      "evaluated": true,
+      "failures": [
+        "burden"
+      ],
+      "setup": false,
+      "pressures": {
+        "spread": 0.46670842,
+        "liquidity": 0.3074613728402446,
+        "burden": 1.279103
+      },
+      "binding": [
+        "burden"
+      ],
+      "peak_pressure": 1.279103,
+      "net_bps": {
+        "5": -64.13,
+        "15": -93.5,
+        "30": -142.99
+      },
+      "gross_bps": {
+        "5": 9.21,
+        "15": -20.16,
+        "30": -69.66
+      },
+      "cost_bps": 73.335421
+    },
+    {
+      "slot": 8,
+      "symbol": "TRUMP/USD",
+      "evaluated": true,
+      "failures": [
+        "liquidity"
+      ],
+      "setup": false,
+      "pressures": {
+        "spread": 0.62796034,
+        "liquidity": 13.009417907906071,
+        "burden": 0.211155
+      },
+      "binding": [
+        "liquidity"
+      ],
+      "peak_pressure": 13.009417907906071,
+      "net_bps": {
+        "5": -99.68,
+        "15": -113.5,
+        "30": -183.82
+      },
+      "gross_bps": {
+        "5": -18.29,
+        "15": -32.1,
+        "30": -102.42
+      },
+      "cost_bps": 81.398017
+    },
+    {
+      "slot": 9,
+      "symbol": "BTC/USD",
+      "evaluated": true,
+      "failures": [
+        "burden",
+        "liquidity"
+      ],
+      "setup": true,
+      "pressures": {
+        "spread": 0.04341772,
+        "liquidity": 33.56287036312794,
+        "burden": 3.605103
+      },
+      "binding": [
+        "liquidity"
+      ],
+      "peak_pressure": 33.56287036312794,
+      "net_bps": {
+        "5": -39.24,
+        "15": -38.35,
+        "30": -52.77
+      },
+      "gross_bps": {
+        "5": 12.93,
+        "15": 13.82,
+        "30": -0.6
+      },
+      "cost_bps": 52.170886
+    },
+    {
+      "slot": 9,
+      "symbol": "LINK/USD",
+      "evaluated": true,
+      "failures": [
+        "burden"
+      ],
+      "setup": true,
+      "pressures": {
+        "spread": 0.40075795999999997,
+        "liquidity": 0.18807780415466793,
+        "burden": 1.678675
+      },
+      "binding": [
+        "burden"
+      ],
+      "peak_pressure": 1.678675,
+      "net_bps": {
+        "5": -23.49,
+        "15": 33.42,
+        "30": -19.29
+      },
+      "gross_bps": {
+        "5": 46.55,
+        "15": 103.46,
+        "30": 50.75
+      },
+      "cost_bps": 70.037898
+    },
+    {
+      "slot": 10,
+      "symbol": "BTC/USD",
+      "evaluated": true,
+      "failures": [
+        "burden",
+        "liquidity"
+      ],
+      "setup": false,
+      "pressures": {
+        "spread": 0.06998564,
+        "liquidity": 33.86596710415739,
+        "burden": 3.941497
+      },
+      "binding": [
+        "liquidity"
+      ],
+      "peak_pressure": 33.86596710415739,
+      "net_bps": {
+        "5": -38.92,
+        "15": -38.76,
+        "30": -53.03
+      },
+      "gross_bps": {
+        "5": 14.58,
+        "15": 14.74,
+        "30": 0.47
+      },
+      "cost_bps": 53.499282
+    },
+    {
+      "slot": 10,
+      "symbol": "LINK/USD",
+      "evaluated": true,
+      "failures": [
+        "burden"
+      ],
+      "setup": true,
+      "pressures": {
+        "spread": 0.4288132,
+        "liquidity": 0.1888260628910505,
+        "burden": 1.714184
+      },
+      "binding": [
+        "burden"
+      ],
+      "peak_pressure": 1.714184,
+      "net_bps": {
+        "5": -20.66,
+        "15": 42.65,
+        "30": -18.29
+      },
+      "gross_bps": {
+        "5": 50.78,
+        "15": 114.09,
+        "30": 53.15
+      },
+      "cost_bps": 71.44066
+    },
+    {
+      "slot": 11,
+      "symbol": "BTC/USD",
+      "evaluated": true,
+      "failures": [
+        "burden",
+        "liquidity"
+      ],
+      "setup": true,
+      "pressures": {
+        "spread": 0.07220886,
+        "liquidity": 33.9463858250484,
+        "burden": 3.526682
+      },
+      "binding": [
+        "liquidity"
+      ],
+      "peak_pressure": 33.9463858250484,
+      "net_bps": {
+        "5": -41.93,
+        "15": -42.83,
+        "30": -57.93
+      },
+      "gross_bps": {
+        "5": 11.68,
+        "15": 10.78,
+        "30": -4.32
+      },
+      "cost_bps": 53.610443
+    },
+    {
+      "slot": 11,
+      "symbol": "LINK/USD",
+      "evaluated": true,
+      "failures": [
+        "burden"
+      ],
+      "setup": true,
+      "pressures": {
+        "spread": 0.43506634,
+        "liquidity": 0.18784938482782895,
+        "burden": 1.714369
+      },
+      "binding": [
+        "burden"
+      ],
+      "peak_pressure": 1.714369,
+      "net_bps": {
+        "5": -24.84,
+        "15": 37.97,
+        "30": -36.67
+      },
+      "gross_bps": {
+        "5": 46.92,
+        "15": 109.72,
+        "30": 35.08
+      },
+      "cost_bps": 71.753317
+    },
+    {
+      "slot": 11,
+      "symbol": "SKY/USD",
+      "evaluated": true,
+      "failures": [
+        "burden"
+      ],
+      "setup": false,
+      "pressures": {
+        "spread": 0.3631819,
+        "liquidity": 0.308768554405727,
+        "burden": 1.185558
+      },
+      "binding": [
+        "burden"
+      ],
+      "peak_pressure": 1.185558,
+      "net_bps": {
+        "5": -68.19,
+        "15": -65.74,
+        "30": -158.64
+      },
+      "gross_bps": {
+        "5": -0.03,
+        "15": 2.42,
+        "30": -90.48
+      },
+      "cost_bps": 68.159095
+    },
+    {
+      "slot": 11,
+      "symbol": "TRUMP/USD",
+      "evaluated": true,
+      "failures": [
+        "liquidity"
+      ],
+      "setup": false,
+      "pressures": {
+        "spread": 0.6156729,
+        "liquidity": 12.891163087722065,
+        "burden": 0.209436
+      },
+      "binding": [
+        "liquidity"
+      ],
+      "peak_pressure": 12.891163087722065,
+      "net_bps": {
+        "5": -35.62,
+        "15": -155.67,
+        "30": -183.86
+      },
+      "gross_bps": {
+        "5": 45.16,
+        "15": -74.89,
+        "30": -103.08
+      },
+      "cost_bps": 80.783645
+    }
+  ]
+}

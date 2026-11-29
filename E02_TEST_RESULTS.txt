@@ -1,0 +1,17 @@
+test_bad_metric (test_rapid_bottleneck.TestBottleneck.test_bad_metric) ... ok
+test_boundary (test_rapid_bottleneck.TestBottleneck.test_boundary) ... ok
+test_discovery (test_rapid_bottleneck.TestBottleneck.test_discovery) ... ok
+test_manifest_tamper (test_rapid_bottleneck.TestBottleneck.test_manifest_tamper) ... ok
+test_missing_not_zero (test_rapid_bottleneck.TestBottleneck.test_missing_not_zero) ... ok
+test_pressure_direction (test_rapid_bottleneck.TestBottleneck.test_pressure_direction) ... ok
+test_unevaluated (test_rapid_bottleneck.TestBottleneck.test_unevaluated) ... ok
+test_wrong_outcome_link (test_rapid_bottleneck.TestBottleneck.test_wrong_outcome_link) ... ok
+test_zero_liquidity (test_rapid_bottleneck.TestBottleneck.test_zero_liquidity) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.108s
+
+OK
+
+Python: Python 3.13.5
+Dependency ripeness.py SHA-256: a5e94b06f6d222e65c1909545c44f239f96a578690b79ecb9645b2d31da04a63
