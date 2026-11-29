@@ -1,0 +1,18 @@
+test_archive_reproduction (test_rapid_regime.Controls.test_archive_reproduction) ... ok
+test_archive_wrong_bytes (test_rapid_regime.Controls.test_archive_wrong_bytes) ... ok
+test_bad_decomposition (test_rapid_regime.Controls.test_bad_decomposition) ... ok
+test_duplicate_symbols (test_rapid_regime.Controls.test_duplicate_symbols) ... ok
+test_empty_group (test_rapid_regime.Controls.test_empty_group) ... ok
+test_leave_self_out (test_rapid_regime.Controls.test_leave_self_out) ... ok
+test_manifest (test_rapid_regime.Controls.test_manifest) ... ok
+test_manifest_tamper (test_rapid_regime.Controls.test_manifest_tamper) ... ok
+test_missing_not_zero (test_rapid_regime.Controls.test_missing_not_zero) ... ok
+test_relative_win_not_profit (test_rapid_regime.Controls.test_relative_win_not_profit) ... ok
+test_seal (test_rapid_regime.Controls.test_seal) ... ok
+test_seal_tamper (test_rapid_regime.Controls.test_seal_tamper) ... ok
+test_tie_not_win (test_rapid_regime.Controls.test_tie_not_win) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.032s
+
+OK
