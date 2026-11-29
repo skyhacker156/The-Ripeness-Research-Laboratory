@@ -1,0 +1,31 @@
+{
+  "plan_sha256": "c4bc99cb9c61e28d5ec90187c5c61ed1662ccf1890040fd2e3580a0235ae78c0",
+  "mode": "DISCOVERY_REPLAY",
+  "status": "OBSERVED",
+  "arms": {
+    "B": {
+      "symbol": "LINK/USD",
+      "net_bps": {
+        "5": -24.84,
+        "15": 37.97,
+        "30": -36.67
+      }
+    },
+    "C": {
+      "symbol": "LINK/USD",
+      "net_bps": {
+        "5": -24.84,
+        "15": 37.97,
+        "30": -36.67
+      }
+    }
+  },
+  "C_minus_B_bps": {
+    "5": 0.0,
+    "15": 0.0,
+    "30": 0.0
+  },
+  "primary_15min_bps": 0.0,
+  "order_authority": "NONE",
+  "interpretation": "hypothetical paired comparison; no independent custody or execution claim"
+}

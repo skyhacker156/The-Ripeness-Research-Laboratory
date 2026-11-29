@@ -1,0 +1,114 @@
+{
+  "version": "SL-RP-001-v0.1",
+  "mode": "DISCOVERY_REPLAY",
+  "order_authority": "NONE",
+  "created_ns": "1795978589396917022",
+  "final_population_id": "5a40f056024d88531657eef1974769e7ede43df570c3e02ee05a7322394b8303",
+  "information_cutoff_ns": "1795931146066873400",
+  "decision_deadline_ns": "1795931446066873400",
+  "session_sha256": "6f36904a8fa994b9c5cb40c54c680793dcf9f83b4f8a1d876c6c3ac38ac789e2",
+  "scan_sha256": [
+    "5ac9e4a61a76e82bf94467603d09332f4ca92967ec9345224b4efdd5e95f2250",
+    "a801ffdc4891e92b4bc77fad598be068837df428b1278eb155c94814073c8485",
+    "498cd860c3520d07241f3bf526449b48bdb269e2a56df9fd372164ecbe7ba98e"
+  ],
+  "research_candidates": [
+    {
+      "symbol": "ARB/USD",
+      "snapshot_score": 0.3488,
+      "setup_persistence": 1,
+      "liquidity_stability": 0.9811266135721038,
+      "burden_improvement": -0.034590460057737804,
+      "burden": [
+        2.189474,
+        2.280466,
+        2.266534
+      ],
+      "liquidity": [
+        23089.640027,
+        23274.02656,
+        22834.766863
+      ],
+      "setups": [
+        "MOMENTUM"
+      ],
+      "roundtrip_cost_bps": 82.66273,
+      "canonical_status": "EXCLUDED",
+      "canonical_reasons": [
+        "cost burden 2.27 above 1.00"
+      ],
+      "snapshot_score_percentile": 0.0,
+      "setup_persistence_percentile": 0.0,
+      "liquidity_stability_percentile": 0.0,
+      "burden_improvement_percentile": 0.0,
+      "ripeness_score": 0.0
+    },
+    {
+      "symbol": "LINK/USD",
+      "snapshot_score": 3.796,
+      "setup_persistence": 3,
+      "liquidity_stability": 0.9948276310575566,
+      "burden_improvement": -0.021040291126872224,
+      "burden": [
+        1.678675,
+        1.714184,
+        1.714369
+      ],
+      "liquidity": [
+        10633.897014,
+        10591.7582,
+        10646.82752
+      ],
+      "setups": [
+        "MOMENTUM"
+      ],
+      "roundtrip_cost_bps": 71.753317,
+      "canonical_status": "EXCLUDED",
+      "canonical_reasons": [
+        "cost burden 1.71 above 1.00"
+      ],
+      "snapshot_score_percentile": 1.0,
+      "setup_persistence_percentile": 1.0,
+      "liquidity_stability_percentile": 1.0,
+      "burden_improvement_percentile": 0.5,
+      "ripeness_score": 0.9166666666666667
+    },
+    {
+      "symbol": "UNI/USD",
+      "snapshot_score": 0.472,
+      "setup_persistence": 2,
+      "liquidity_stability": 0.9874076495493695,
+      "burden_improvement": -0.016217364979972504,
+      "burden": [
+        2.132226,
+        2.253231,
+        2.167087
+      ],
+      "liquidity": [
+        3268.849865,
+        3285.75037,
+        3310.537311
+      ],
+      "setups": [
+        "MOMENTUM"
+      ],
+      "roundtrip_cost_bps": 69.443346,
+      "canonical_status": "EXCLUDED",
+      "canonical_reasons": [
+        "cost burden 2.17 above 1.00"
+      ],
+      "snapshot_score_percentile": 0.5,
+      "setup_persistence_percentile": 0.5,
+      "liquidity_stability_percentile": 0.5,
+      "burden_improvement_percentile": 1.0,
+      "ripeness_score": 0.5833333333333333
+    }
+  ],
+  "choices": {
+    "B": "LINK/USD",
+    "C": "LINK/USD"
+  },
+  "abstain_reason": null,
+  "script_sha256": "a5e94b06f6d222e65c1909545c44f239f96a578690b79ecb9645b2d31da04a63",
+  "plan_sha256": "c4bc99cb9c61e28d5ec90187c5c61ed1662ccf1890040fd2e3580a0235ae78c0"
+}

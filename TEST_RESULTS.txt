@@ -1,0 +1,13 @@
+test_discovery_refused (test_ripeness.TestLab.test_discovery_refused) ... ok
+test_discovery_replay (test_ripeness.TestLab.test_discovery_replay) ... ok
+test_invalid_candidate (test_ripeness.TestLab.test_invalid_candidate) ... ok
+test_manifest_tamper (test_ripeness.TestLab.test_manifest_tamper) ... ok
+test_nan (test_ripeness.TestLab.test_nan) ... ok
+test_percentile_ties (test_ripeness.TestLab.test_percentile_ties) ... ok
+test_plan_tamper (test_ripeness.TestLab.test_plan_tamper) ... ok
+test_singleton (test_ripeness.TestLab.test_singleton) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.039s
+
+OK
