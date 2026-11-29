@@ -1,0 +1,828 @@
+{
+  "version": "SL-RP-002-E10-v0.1",
+  "mode": "RETROSPECTIVE_DESCRIPTIVE_ONLY",
+  "trial_id": "E06-002-20261129T214339Z",
+  "archive_sha256": "9dfed6b57e105d38270fc35f142deaa64450e3da3f511df00855929269d05710",
+  "verified_manifest_files": 35,
+  "registration_seal": "b4b523688ba0c747a584b90d3c8075a2a845d5917f0bd165e65e7dd6b3149105",
+  "plan_seal": "e9ac3096c1d46f7ce13bb4dfb578238bd883aa3b916a7b5c1e7fee1b894ed6fc",
+  "sealed_choices": {},
+  "sealed_abstain_reason": "fewer than two matched research candidates",
+  "rankable_observations": 10,
+  "valid_counts": [
+    20,
+    30,
+    28,
+    24,
+    20,
+    31,
+    19,
+    17,
+    32,
+    19,
+    20
+  ],
+  "qualifying_counts": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    5,
+    2,
+    null,
+    6,
+    0,
+    0
+  ],
+  "ever_ranked_symbols": [
+    "AAVE/USD",
+    "ARB/USD",
+    "DOGE/USD",
+    "FIL/USD",
+    "SKY/USD",
+    "UNI/USD",
+    "WIF/USD"
+  ],
+  "states": {
+    "AAVE/USD": [
+      "EVALUATED_NOT_RANKED",
+      "EVALUATED_NOT_RANKED",
+      "EVALUATED_NOT_RANKED",
+      "UNOBSERVED_INSTRUMENT",
+      "RANKED",
+      "RANKED",
+      "UNOBSERVED_INSTRUMENT",
+      "UNOBSERVED_SNAPSHOT",
+      "EVALUATED_NOT_RANKED",
+      "UNOBSERVED_INSTRUMENT",
+      "EVALUATED_NOT_RANKED"
+    ],
+    "ARB/USD": [
+      "UNOBSERVED_INSTRUMENT",
+      "EVALUATED_NOT_RANKED",
+      "EVALUATED_NOT_RANKED",
+      "EVALUATED_NOT_RANKED",
+      "EVALUATED_NOT_RANKED",
+      "RANKED",
+      "EVALUATED_NOT_RANKED",
+      "UNOBSERVED_SNAPSHOT",
+      "RANKED",
+      "EVALUATED_NOT_RANKED",
+      "UNOBSERVED_INSTRUMENT"
+    ],
+    "DOGE/USD": [
+      "EVALUATED_NOT_RANKED",
+      "EVALUATED_NOT_RANKED",
+      "EVALUATED_NOT_RANKED",
+      "EVALUATED_NOT_RANKED",
+      "EVALUATED_NOT_RANKED",
+      "EVALUATED_NOT_RANKED",
+      "EVALUATED_NOT_RANKED",
+      "UNOBSERVED_SNAPSHOT",
+      "RANKED",
+      "EVALUATED_NOT_RANKED",
+      "EVALUATED_NOT_RANKED"
+    ],
+    "FIL/USD": [
+      "EVALUATED_NOT_RANKED",
+      "EVALUATED_NOT_RANKED",
+      "EVALUATED_NOT_RANKED",
+      "EVALUATED_NOT_RANKED",
+      "UNOBSERVED_INSTRUMENT",
+      "EVALUATED_NOT_RANKED",
+      "EVALUATED_NOT_RANKED",
+      "UNOBSERVED_SNAPSHOT",
+      "RANKED",
+      "UNOBSERVED_INSTRUMENT",
+      "UNOBSERVED_INSTRUMENT"
+    ],
+    "SKY/USD": [
+      "UNOBSERVED_INSTRUMENT",
+      "EVALUATED_NOT_RANKED",
+      "EVALUATED_NOT_RANKED",
+      "UNOBSERVED_INSTRUMENT",
+      "UNOBSERVED_INSTRUMENT",
+      "RANKED",
+      "UNOBSERVED_INSTRUMENT",
+      "UNOBSERVED_SNAPSHOT",
+      "RANKED",
+      "UNOBSERVED_INSTRUMENT",
+      "UNOBSERVED_INSTRUMENT"
+    ],
+    "UNI/USD": [
+      "UNOBSERVED_INSTRUMENT",
+      "EVALUATED_NOT_RANKED",
+      "EVALUATED_NOT_RANKED",
+      "UNOBSERVED_INSTRUMENT",
+      "EVALUATED_NOT_RANKED",
+      "RANKED",
+      "RANKED",
+      "UNOBSERVED_SNAPSHOT",
+      "RANKED",
+      "EVALUATED_NOT_RANKED",
+      "EVALUATED_NOT_RANKED"
+    ],
+    "WIF/USD": [
+      "UNOBSERVED_INSTRUMENT",
+      "EVALUATED_NOT_RANKED",
+      "EVALUATED_NOT_RANKED",
+      "EVALUATED_NOT_RANKED",
+      "UNOBSERVED_INSTRUMENT",
+      "RANKED",
+      "RANKED",
+      "UNOBSERVED_SNAPSHOT",
+      "RANKED",
+      "EVALUATED_NOT_RANKED",
+      "EVALUATED_NOT_RANKED"
+    ]
+  },
+  "transitions": [
+    {
+      "from_observation": 5,
+      "to_observation": 6,
+      "symbol": "AAVE/USD",
+      "classification": "PERSISTED",
+      "loss_flags": [],
+      "next_reasons": [],
+      "elapsed_s": 60.059,
+      "prior_setups": [
+        "MOMENTUM"
+      ],
+      "next_setups": [
+        "MOMENTUM"
+      ],
+      "before": {
+        "r5": 0.001792,
+        "r15": 0.00294,
+        "acceleration": 0.002714,
+        "rs_btc": 0.003426,
+        "cost_burden": 0.803754,
+        "top_liquidity_usd": 4490.430805,
+        "spread_bps": 21.085518
+      },
+      "after": {
+        "r5": 0.002937,
+        "r15": 0.000857,
+        "acceleration": 0.004472,
+        "rs_btc": 0.002063,
+        "cost_burden": 0.827067,
+        "top_liquidity_usd": 4540.563,
+        "spread_bps": 23.144321
+      },
+      "negative_momentum_inputs": [],
+      "rounded_zero_momentum_inputs": []
+    },
+    {
+      "from_observation": 6,
+      "to_observation": 7,
+      "symbol": "AAVE/USD",
+      "classification": "UNOBSERVED_INSTRUMENT",
+      "loss_flags": [],
+      "next_reasons": [
+        "stale or missing quote"
+      ],
+      "elapsed_s": 59.816,
+      "prior_setups": [
+        "MOMENTUM"
+      ],
+      "next_setups": null,
+      "before": {
+        "r5": 0.002937,
+        "r15": 0.000857,
+        "acceleration": 0.004472,
+        "rs_btc": 0.002063,
+        "cost_burden": 0.827067,
+        "top_liquidity_usd": 4540.563,
+        "spread_bps": 23.144321
+      },
+      "after": null,
+      "negative_momentum_inputs": [],
+      "rounded_zero_momentum_inputs": []
+    },
+    {
+      "from_observation": 6,
+      "to_observation": 7,
+      "symbol": "ARB/USD",
+      "classification": "EVALUATED_LOSS",
+      "loss_flags": [
+        "SETUP"
+      ],
+      "next_reasons": [
+        "no setup"
+      ],
+      "elapsed_s": 59.816,
+      "prior_setups": [
+        "MOMENTUM"
+      ],
+      "next_setups": [],
+      "before": {
+        "r5": 0.003146,
+        "r15": 0.001808,
+        "acceleration": 0.003478,
+        "rs_btc": 0.003014,
+        "cost_burden": 0.855293,
+        "top_liquidity_usd": 22502.800608,
+        "spread_bps": 32.929889
+      },
+      "after": {
+        "r5": 0.003235,
+        "r15": -0.000386,
+        "acceleration": 0.004229,
+        "rs_btc": 0.001948,
+        "cost_burden": 0.837499,
+        "top_liquidity_usd": 22528.214682,
+        "spread_bps": 31.212705
+      },
+      "negative_momentum_inputs": [
+        "r15"
+      ],
+      "rounded_zero_momentum_inputs": []
+    },
+    {
+      "from_observation": 6,
+      "to_observation": 7,
+      "symbol": "SKY/USD",
+      "classification": "UNOBSERVED_INSTRUMENT",
+      "loss_flags": [],
+      "next_reasons": [
+        "stale or missing quote"
+      ],
+      "elapsed_s": 59.816,
+      "prior_setups": [
+        "MOMENTUM"
+      ],
+      "next_setups": null,
+      "before": {
+        "r5": 0.004819,
+        "r15": 0.006366,
+        "acceleration": 0.003666,
+        "rs_btc": 0.007572,
+        "cost_burden": 0.955163,
+        "top_liquidity_usd": 6464.71476,
+        "spread_bps": 21.643867
+      },
+      "after": null,
+      "negative_momentum_inputs": [],
+      "rounded_zero_momentum_inputs": []
+    },
+    {
+      "from_observation": 6,
+      "to_observation": 7,
+      "symbol": "UNI/USD",
+      "classification": "PERSISTED",
+      "loss_flags": [],
+      "next_reasons": [],
+      "elapsed_s": 59.816,
+      "prior_setups": [
+        "MOMENTUM"
+      ],
+      "next_setups": [
+        "MOMENTUM"
+      ],
+      "before": {
+        "r5": 0.003097,
+        "r15": 0.001206,
+        "acceleration": 0.00314,
+        "rs_btc": 0.002412,
+        "cost_burden": 0.690942,
+        "top_liquidity_usd": 3212.4337,
+        "spread_bps": 19.099709
+      },
+      "after": {
+        "r5": 0.003619,
+        "r15": 0.000661,
+        "acceleration": 0.004011,
+        "rs_btc": 0.002995,
+        "cost_burden": 0.673623,
+        "top_liquidity_usd": 3258.55653,
+        "spread_bps": 17.54747
+      },
+      "negative_momentum_inputs": [],
+      "rounded_zero_momentum_inputs": []
+    },
+    {
+      "from_observation": 6,
+      "to_observation": 7,
+      "symbol": "WIF/USD",
+      "classification": "PERSISTED",
+      "loss_flags": [],
+      "next_reasons": [],
+      "elapsed_s": 59.816,
+      "prior_setups": [
+        "MOMENTUM"
+      ],
+      "next_setups": [
+        "MOMENTUM"
+      ],
+      "before": {
+        "r5": 0.001462,
+        "r15": 0.002305,
+        "acceleration": 0.002207,
+        "rs_btc": 0.003511,
+        "cost_burden": 0.786081,
+        "top_liquidity_usd": 14446.067864,
+        "spread_bps": 29.654485
+      },
+      "after": {
+        "r5": 0.003026,
+        "r15": 0.002079,
+        "acceleration": 0.004169,
+        "rs_btc": 0.004413,
+        "cost_burden": 0.826517,
+        "top_liquidity_usd": 14321.145044,
+        "spread_bps": 34.542314
+      },
+      "negative_momentum_inputs": [],
+      "rounded_zero_momentum_inputs": []
+    },
+    {
+      "from_observation": 7,
+      "to_observation": 8,
+      "symbol": "UNI/USD",
+      "classification": "UNOBSERVED_SNAPSHOT",
+      "loss_flags": [],
+      "next_reasons": [
+        "stale or missing quote"
+      ],
+      "elapsed_s": 60.267,
+      "prior_setups": [
+        "MOMENTUM"
+      ],
+      "next_setups": null,
+      "before": {
+        "r5": 0.003619,
+        "r15": 0.000661,
+        "acceleration": 0.004011,
+        "rs_btc": 0.002995,
+        "cost_burden": 0.673623,
+        "top_liquidity_usd": 3258.55653,
+        "spread_bps": 17.54747
+      },
+      "after": null,
+      "negative_momentum_inputs": [],
+      "rounded_zero_momentum_inputs": []
+    },
+    {
+      "from_observation": 7,
+      "to_observation": 8,
+      "symbol": "WIF/USD",
+      "classification": "UNOBSERVED_SNAPSHOT",
+      "loss_flags": [],
+      "next_reasons": [
+        "scan not rankable: valid coverage below minimum"
+      ],
+      "elapsed_s": 60.267,
+      "prior_setups": [
+        "MOMENTUM"
+      ],
+      "next_setups": null,
+      "before": {
+        "r5": 0.003026,
+        "r15": 0.002079,
+        "acceleration": 0.004169,
+        "rs_btc": 0.004413,
+        "cost_burden": 0.826517,
+        "top_liquidity_usd": 14321.145044,
+        "spread_bps": 34.542314
+      },
+      "after": null,
+      "negative_momentum_inputs": [],
+      "rounded_zero_momentum_inputs": []
+    },
+    {
+      "from_observation": 9,
+      "to_observation": 10,
+      "symbol": "ARB/USD",
+      "classification": "EVALUATED_LOSS",
+      "loss_flags": [
+        "SETUP"
+      ],
+      "next_reasons": [
+        "no setup"
+      ],
+      "elapsed_s": 59.988,
+      "prior_setups": [
+        "MOMENTUM"
+      ],
+      "next_setups": [],
+      "before": {
+        "r5": 0.002903,
+        "r15": 0.001703,
+        "acceleration": 0.004559,
+        "rs_btc": 0.001108,
+        "cost_burden": 0.852778,
+        "top_liquidity_usd": 22504.240668,
+        "spread_bps": 32.597586
+      },
+      "after": {
+        "r5": -0.0011,
+        "r15": 0.000332,
+        "acceleration": -0.001321,
+        "rs_btc": -0.000911,
+        "cost_burden": 0.816108,
+        "top_liquidity_usd": 22285.002891,
+        "spread_bps": 30.124783
+      },
+      "negative_momentum_inputs": [
+        "r5",
+        "acceleration",
+        "rs_btc"
+      ],
+      "rounded_zero_momentum_inputs": []
+    },
+    {
+      "from_observation": 9,
+      "to_observation": 10,
+      "symbol": "DOGE/USD",
+      "classification": "EVALUATED_LOSS",
+      "loss_flags": [
+        "SETUP"
+      ],
+      "next_reasons": [
+        "no setup"
+      ],
+      "elapsed_s": 59.988,
+      "prior_setups": [
+        "MOMENTUM"
+      ],
+      "next_setups": [],
+      "before": {
+        "r5": 0.002899,
+        "r15": 0.001527,
+        "acceleration": 0.003764,
+        "rs_btc": 0.000932,
+        "cost_burden": 0.94076,
+        "top_liquidity_usd": 14087.587633,
+        "spread_bps": 27.280327
+      },
+      "after": {
+        "r5": 0.000367,
+        "r15": 0.001605,
+        "acceleration": -6.8e-05,
+        "rs_btc": 0.000362,
+        "cost_burden": 0.979092,
+        "top_liquidity_usd": 14220.783887,
+        "spread_bps": 30.650531
+      },
+      "negative_momentum_inputs": [
+        "acceleration"
+      ],
+      "rounded_zero_momentum_inputs": []
+    },
+    {
+      "from_observation": 9,
+      "to_observation": 10,
+      "symbol": "FIL/USD",
+      "classification": "UNOBSERVED_INSTRUMENT",
+      "loss_flags": [],
+      "next_reasons": [
+        "stale or missing quote"
+      ],
+      "elapsed_s": 59.988,
+      "prior_setups": [
+        "MOMENTUM"
+      ],
+      "next_setups": null,
+      "before": {
+        "r5": 0.004287,
+        "r15": 0.001543,
+        "acceleration": 0.005597,
+        "rs_btc": 0.000948,
+        "cost_burden": 0.84017,
+        "top_liquidity_usd": 12989.500381,
+        "spread_bps": 32.662377
+      },
+      "after": null,
+      "negative_momentum_inputs": [],
+      "rounded_zero_momentum_inputs": []
+    },
+    {
+      "from_observation": 9,
+      "to_observation": 10,
+      "symbol": "SKY/USD",
+      "classification": "UNOBSERVED_INSTRUMENT",
+      "loss_flags": [],
+      "next_reasons": [
+        "stale or missing quote"
+      ],
+      "elapsed_s": 59.988,
+      "prior_setups": [
+        "MOMENTUM"
+      ],
+      "next_setups": null,
+      "before": {
+        "r5": 0.00136,
+        "r15": 0.004975,
+        "acceleration": 0.000266,
+        "rs_btc": 0.00438,
+        "cost_burden": 0.949326,
+        "top_liquidity_usd": 6516.852902,
+        "spread_bps": 24.172416
+      },
+      "after": null,
+      "negative_momentum_inputs": [],
+      "rounded_zero_momentum_inputs": []
+    },
+    {
+      "from_observation": 9,
+      "to_observation": 10,
+      "symbol": "UNI/USD",
+      "classification": "EVALUATED_LOSS",
+      "loss_flags": [
+        "SETUP"
+      ],
+      "next_reasons": [
+        "no setup"
+      ],
+      "elapsed_s": 59.988,
+      "prior_setups": [
+        "MOMENTUM"
+      ],
+      "next_setups": [],
+      "before": {
+        "r5": 0.003384,
+        "r15": 0.002701,
+        "acceleration": 0.003262,
+        "rs_btc": 0.002106,
+        "cost_burden": 0.689629,
+        "top_liquidity_usd": 3215.3616,
+        "spread_bps": 19.563091
+      },
+      "after": {
+        "r5": 1.4e-05,
+        "r15": 0.002678,
+        "acceleration": -0.000828,
+        "rs_btc": 0.001436,
+        "cost_burden": 0.6972,
+        "top_liquidity_usd": 3209.185625,
+        "spread_bps": 21.100331
+      },
+      "negative_momentum_inputs": [
+        "acceleration"
+      ],
+      "rounded_zero_momentum_inputs": []
+    },
+    {
+      "from_observation": 9,
+      "to_observation": 10,
+      "symbol": "WIF/USD",
+      "classification": "EVALUATED_LOSS",
+      "loss_flags": [
+        "SETUP"
+      ],
+      "next_reasons": [
+        "no setup"
+      ],
+      "elapsed_s": 59.988,
+      "prior_setups": [
+        "MOMENTUM"
+      ],
+      "next_setups": [],
+      "before": {
+        "r5": 0.003173,
+        "r15": 0.002596,
+        "acceleration": 0.004179,
+        "rs_btc": 0.002001,
+        "cost_burden": 0.84779,
+        "top_liquidity_usd": 14476.508411,
+        "spread_bps": 36.573316
+      },
+      "after": {
+        "r5": -0.000494,
+        "r15": 0.000236,
+        "acceleration": -5.6e-05,
+        "rs_btc": -0.001006,
+        "cost_burden": 0.787414,
+        "top_liquidity_usd": 14406.532963,
+        "spread_bps": 32.481913
+      },
+      "negative_momentum_inputs": [
+        "r5",
+        "acceleration",
+        "rs_btc"
+      ],
+      "rounded_zero_momentum_inputs": []
+    }
+  ],
+  "transition_counts": {
+    "PERSISTED": 3,
+    "UNOBSERVED_INSTRUMENT": 4,
+    "EVALUATED_LOSS": 5,
+    "UNOBSERVED_SNAPSHOT": 2
+  },
+  "evaluated_loss_flags": {
+    "SETUP": 5
+  },
+  "episodes": [
+    {
+      "symbol": "AAVE/USD",
+      "first_observation": 5,
+      "last_observation": 6,
+      "observed_count": 2,
+      "left_censored": true,
+      "right_censored": true
+    },
+    {
+      "symbol": "ARB/USD",
+      "first_observation": 6,
+      "last_observation": 6,
+      "observed_count": 1,
+      "left_censored": false,
+      "right_censored": false
+    },
+    {
+      "symbol": "ARB/USD",
+      "first_observation": 9,
+      "last_observation": 9,
+      "observed_count": 1,
+      "left_censored": true,
+      "right_censored": false
+    },
+    {
+      "symbol": "DOGE/USD",
+      "first_observation": 9,
+      "last_observation": 9,
+      "observed_count": 1,
+      "left_censored": true,
+      "right_censored": false
+    },
+    {
+      "symbol": "FIL/USD",
+      "first_observation": 9,
+      "last_observation": 9,
+      "observed_count": 1,
+      "left_censored": true,
+      "right_censored": true
+    },
+    {
+      "symbol": "SKY/USD",
+      "first_observation": 6,
+      "last_observation": 6,
+      "observed_count": 1,
+      "left_censored": true,
+      "right_censored": true
+    },
+    {
+      "symbol": "SKY/USD",
+      "first_observation": 9,
+      "last_observation": 9,
+      "observed_count": 1,
+      "left_censored": true,
+      "right_censored": true
+    },
+    {
+      "symbol": "UNI/USD",
+      "first_observation": 6,
+      "last_observation": 7,
+      "observed_count": 2,
+      "left_censored": false,
+      "right_censored": true
+    },
+    {
+      "symbol": "UNI/USD",
+      "first_observation": 9,
+      "last_observation": 9,
+      "observed_count": 1,
+      "left_censored": true,
+      "right_censored": false
+    },
+    {
+      "symbol": "WIF/USD",
+      "first_observation": 6,
+      "last_observation": 7,
+      "observed_count": 2,
+      "left_censored": true,
+      "right_censored": true
+    },
+    {
+      "symbol": "WIF/USD",
+      "first_observation": 9,
+      "last_observation": 9,
+      "observed_count": 1,
+      "left_censored": true,
+      "right_censored": false
+    }
+  ],
+  "final_outcomes_only": {
+    "by_horizon": {
+      "5": {
+        "observed": 20,
+        "positive": 0,
+        "median_net_bps": -83.15
+      },
+      "15": {
+        "observed": 20,
+        "positive": 0,
+        "median_net_bps": -118.435
+      },
+      "30": {
+        "observed": 20,
+        "positive": 0,
+        "median_net_bps": -109.705
+      }
+    },
+    "ever_ranked_symbols": {
+      "AAVE/USD": {
+        "5": {
+          "status": "OBSERVED",
+          "net_bps": -58.12
+        },
+        "15": {
+          "status": "OBSERVED",
+          "net_bps": -85.71
+        },
+        "30": {
+          "status": "OBSERVED",
+          "net_bps": -92.41
+        }
+      },
+      "ARB/USD": {
+        "5": {
+          "status": "NOT_APPLICABLE",
+          "net_bps": null
+        },
+        "15": {
+          "status": "NOT_APPLICABLE",
+          "net_bps": null
+        },
+        "30": {
+          "status": "NOT_APPLICABLE",
+          "net_bps": null
+        }
+      },
+      "DOGE/USD": {
+        "5": {
+          "status": "OBSERVED",
+          "net_bps": -80.01
+        },
+        "15": {
+          "status": "OBSERVED",
+          "net_bps": -107.28
+        },
+        "30": {
+          "status": "OBSERVED",
+          "net_bps": -86.38
+        }
+      },
+      "FIL/USD": {
+        "5": {
+          "status": "NOT_APPLICABLE",
+          "net_bps": null
+        },
+        "15": {
+          "status": "NOT_APPLICABLE",
+          "net_bps": null
+        },
+        "30": {
+          "status": "NOT_APPLICABLE",
+          "net_bps": null
+        }
+      },
+      "SKY/USD": {
+        "5": {
+          "status": "NOT_APPLICABLE",
+          "net_bps": null
+        },
+        "15": {
+          "status": "NOT_APPLICABLE",
+          "net_bps": null
+        },
+        "30": {
+          "status": "NOT_APPLICABLE",
+          "net_bps": null
+        }
+      },
+      "UNI/USD": {
+        "5": {
+          "status": "OBSERVED",
+          "net_bps": -59.89
+        },
+        "15": {
+          "status": "OBSERVED",
+          "net_bps": -87.83
+        },
+        "30": {
+          "status": "OBSERVED",
+          "net_bps": -88.27
+        }
+      },
+      "WIF/USD": {
+        "5": {
+          "status": "OBSERVED",
+          "net_bps": -93.28
+        },
+        "15": {
+          "status": "OBSERVED",
+          "net_bps": -143.5
+        },
+        "30": {
+          "status": "OBSERVED",
+          "net_bps": -115.6
+        }
+      }
+    },
+    "limitation": "Final decision-deadline returns only; no return from earlier qualification times inferred."
+  },
+  "order_authority": "NONE"
+}

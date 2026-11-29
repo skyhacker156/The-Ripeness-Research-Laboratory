@@ -1,0 +1,11 @@
+# SL-RP-002-E10 v0.1 — Opportunity Transience
+
+Status: retrospective exploratory diagnostic, not a preregistered prospective test. No order authority.
+
+Question: when a previously qualifying instrument stops being ranked at the next scheduled observation, was it still evaluated and excluded, or was it no longer observable? No revised rankings, setups, thresholds, weights, candidate rules, or E06 disposition. No future acquisition. Input: original private E06-002_Evidence.zip (pre-result archive; contains the committed abstention and supplementary final-slot outcomes). Verify the manifest files, registration/plan/inner plan seals, scan/session linkages and clock/grid evidence before analysis. External receipt verification is outside the script. A hash match does not authenticate the data provider.
+
+Unit: one previously RANKED instrument at a completed rankable snapshot with an adjacent next snapshot. No bridging gaps. Distinguish PERSISTED, EVALUATED_LOSS (rankable and valid EXCLUDED), UNOBSERVED_INSTRUMENT, UNOBSERVED_SNAPSHOT. Loss flags are nonexclusive reason labels, not causal effects. Missing or invalid data never count as demonstrated setup loss. For prior MOMENTUM setups report strictly negative recorded rounded inputs; zero is separately ambiguous. Count consecutive sampled RANKED runs, censor ends or starts at unobserved states and window boundaries. Do not infer continuous duration or a market half-life. One-based observation numbering.
+
+Supplementary analysis: verify final population linkage, evaluation start, mature cursor, deadline close provenance and cost arithmetic. Report only final-deadline hypothetical returns, with missing values retained. Never attach these returns to earlier qualification episodes or score the E06 abstention. No threshold tuning, no prediction or execution claims. Repeated instruments and overlapping snapshots are dependent; descriptive counts only.
+
+Future experiment (not implemented/authorized): preregister a separate fixed-grid diagnostic with each qualifying snapshot's own sealed time and later matured outcomes, compare against same-cutoff baselines, retain all missing data and enforce a single bounded acquisition. No opportunistic selection of the best historical slot.

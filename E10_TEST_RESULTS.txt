@@ -1,0 +1,21 @@
+test_archive_replay (test_rapid_transience.TransitionTests.test_archive_replay) ... ok
+test_btc_no_relative_gate (test_rapid_transience.TransitionTests.test_btc_no_relative_gate) ... ok
+test_censoring_and_no_bridging (test_rapid_transience.TransitionTests.test_censoring_and_no_bridging) ... ok
+test_duplicate_symbol (test_rapid_transience.TransitionTests.test_duplicate_symbol) ... ok
+test_invalid_origin (test_rapid_transience.TransitionTests.test_invalid_origin) ... ok
+test_manifest_tamper (test_rapid_transience.TransitionTests.test_manifest_tamper) ... ok
+test_missing_is_not_loss (test_rapid_transience.TransitionTests.test_missing_is_not_loss) ... ok
+test_momentum_signs (test_rapid_transience.TransitionTests.test_momentum_signs) ... ok
+test_multiple_gates (test_rapid_transience.TransitionTests.test_multiple_gates) ... ok
+test_persist (test_rapid_transience.TransitionTests.test_persist) ... ok
+test_seal_tamper (test_rapid_transience.TransitionTests.test_seal_tamper) ... ok
+test_setup_loss (test_rapid_transience.TransitionTests.test_setup_loss) ... ok
+test_stale_is_not_loss (test_rapid_transience.TransitionTests.test_stale_is_not_loss) ... ok
+test_unknown_reason (test_rapid_transience.TransitionTests.test_unknown_reason) ... ok
+test_unrankable_precedes_member (test_rapid_transience.TransitionTests.test_unrankable_precedes_member) ... ok
+test_window_end_censored (test_rapid_transience.TransitionTests.test_window_end_censored) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.033s
+
+OK
