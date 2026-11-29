@@ -1,0 +1,25 @@
+Python 3.13.5
+Command: E08_SCANS=/mnt/data/runfiles.zip E08_OUTCOMES=/mnt/data/sentinel_forward_I7.zip python -B -m unittest -v test_rapid_baseline
+Controller tests use synthetic scans/outcomes, mocked wall clock and git state. Discovery replay uses original archives.
+test_bad_provenance (test_rapid_baseline.Controller.test_bad_provenance) ... ok
+test_blocked_revision (test_rapid_baseline.Controller.test_blocked_revision) ... ok
+test_close_preserves_attempt (test_rapid_baseline.Controller.test_close_preserves_attempt) ... ok
+test_early_outcome (test_rapid_baseline.Controller.test_early_outcome) ... ok
+test_end_to_end (test_rapid_baseline.Controller.test_end_to_end) ... ok
+test_late_plan (test_rapid_baseline.Controller.test_late_plan) ... ok
+test_missing_primary (test_rapid_baseline.Controller.test_missing_primary) ... ok
+test_no_replacement (test_rapid_baseline.Controller.test_no_replacement) ... ok
+test_registration_order (test_rapid_baseline.Controller.test_registration_order) ... ok
+test_wrong_cost (test_rapid_baseline.Controller.test_wrong_cost) ... ok
+test_abstention (test_rapid_baseline.Rules.test_abstention) ... ok
+test_distinct_rules (test_rapid_baseline.Rules.test_distinct_rules) ... ok
+test_mismatched_bc (test_rapid_baseline.Rules.test_mismatched_bc) ... ok
+test_missing_not_zero (test_rapid_baseline.Rules.test_missing_not_zero) ... ok
+test_no_selection_on_missing_input (test_rapid_baseline.Rules.test_no_selection_on_missing_input) ... ok
+test_replay (test_rapid_baseline.Rules.test_replay) ... ok
+test_tie_lexicographic (test_rapid_baseline.Rules.test_tie_lexicographic) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.556s
+
+OK
