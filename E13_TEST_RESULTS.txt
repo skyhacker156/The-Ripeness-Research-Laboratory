@@ -1,0 +1,18 @@
+test_archive_replay (test_rapid_feasibility.TestBoundary.test_archive_replay) ... ok
+test_cost_floor (test_rapid_feasibility.TestBoundary.test_cost_floor) ... ok
+test_duplicate (test_rapid_feasibility.TestBoundary.test_duplicate) ... ok
+test_fee_sensitivity (test_rapid_feasibility.TestBoundary.test_fee_sensitivity) ... ok
+test_invalid_size (test_rapid_feasibility.TestBoundary.test_invalid_size) ... ok
+test_missing (test_rapid_feasibility.TestBoundary.test_missing) ... ok
+test_negative (test_rapid_feasibility.TestBoundary.test_negative) ... ok
+test_notional (test_rapid_feasibility.TestBoundary.test_notional) ... ok
+test_return_mismatch (test_rapid_feasibility.TestBoundary.test_return_mismatch) ... ok
+test_rounding (test_rapid_feasibility.TestBoundary.test_rounding) ... ok
+test_target_150 (test_rapid_feasibility.TestBoundary.test_target_150) ... ok
+test_target_3000 (test_rapid_feasibility.TestBoundary.test_target_3000) ... ok
+test_zero_friction (test_rapid_feasibility.TestBoundary.test_zero_friction) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.141s
+
+OK
