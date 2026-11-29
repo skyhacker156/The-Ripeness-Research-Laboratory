@@ -1,0 +1,1449 @@
+{
+  "experiment": "SL-RP-002-E05-v0.1",
+  "classification": "RETROSPECTIVE_DISCOVERY_ONLY",
+  "order_authority": "NONE",
+  "session_sha256": "6f36904a8fa994b9c5cb40c54c680793dcf9f83b4f8a1d876c6c3ac38ac789e2",
+  "scan_sha256": [
+    "82e66f7e8917900373ff5abad0d7a557e2861f6d525f7b39704337ab551d67f5",
+    "a2915bbe04c43551d46ff3ab55405385e1d23a5917b483ffa310d753e0528626",
+    "7808b4d15de3d7c85d634ec08aa28fc64a2bff168c6c70b7d975ebc2b519eb9f",
+    "3ff7f9f9f9f30eab0bea8000e89aa108a9ba7bddf88b05f61ab9b9b6a07fea8d",
+    "7171fc07f073b9605fd8eea7aacaa86d68a123658427b351bfdc1118cf4453bd",
+    "32d9618a16987feee84dc66ffcde2304f671dd737f8a09ded84d700759252835",
+    "71bdc5baeddf8f7f8f86c9326ad9cb335dbb846599ad13a61162fdf101b6b8ae",
+    "e42c5f1aab5f5a7e6c99f7fb71cdb1b8b56da411936e820848160fc11e14d828",
+    "5ac9e4a61a76e82bf94467603d09332f4ca92967ec9345224b4efdd5e95f2250",
+    "a801ffdc4891e92b4bc77fad598be068837df428b1278eb155c94814073c8485",
+    "498cd860c3520d07241f3bf526449b48bdb269e2a56df9fd372164ecbe7ba98e"
+  ],
+  "outcome_sha256": {
+    "999de8f410956af5b27f8390d386afb1429d7dd643f5be122c955610c1507d89": "42a6be0d40babbffec3a1a3de655e056821f9b698fe2c5effca69dd8f1e6cfd3",
+    "75b43da0911501d35dc7243fc65023c60ea9734e4b68ff966db988bfcaf4378f": "e81995f168be808a9ae05ab793981eca272365a21ae495dc69d9e0939f021bf3",
+    "5831f08a6eb1596260ff6892b74478180686d3da7ae88b4bb03f82a9861f4cd7": "e6cbaa5868590b6b64929d128bbb85c3dcb12784a2610d282cc464707038d5c4",
+    "6e6d8421b0be7144119eb2468620f4dc62da0f62256b3c30f060c8adedf03a88": "ee902038733e2b23b0575d1544c63b1edd5ee37c1f90515ff960c2eba7bf79f3",
+    "6441cba071e84338c78f170d6e67caf7a344cfc234de0f81a3051bc71c9c017c": "50c5f897a55a11c00ca6b4692cdb2e8d18ac474e808040bee05c8a41c2526a7b",
+    "5d097e7a47312f3d408e657a1e9a4923e46538a422fe1800eed6ab26140bf5a6": "744ff95570fc5b96b1feab749a53802c7c5853cfb8f1ada4a1b208853720efbf",
+    "ed87e75d1045355413815fe461949fbbb9dce22f26418cbb72bb3bfcba161c3f": "a125e7c72144b07a3a96ffceeb92ad11f1ddfed8c4602af73e7eeaf5c6e3e827",
+    "f81e14fe0d75405dd4f651cfbf3534eb2794234fed4df5e23864d5fb94de93e3": "239d9d30052c3439c415594e3f4293bdb90c5fd3d423a07af3c7f22b0e781aa1",
+    "b9a814cea3d2dbc54fc6f35dc94ae2452e98ad4d28a5b2bd0dcbc77ce311e4d0": "fbf1270c98d3ff4b93f0fe70b5343f9284c306e6c4ab079125090c5c9f8267b3",
+    "1d92073e1f88786278be43688063bdb9bf8a13759676942055822b8b9892b6b4": "1ff24af77d05b42636460db908a3f6c7541ed8f3173738ff6841fa19c621a85f",
+    "5a40f056024d88531657eef1974769e7ede43df570c3e02ee05a7322394b8303": "49a7390f2cd8f8b2d0c7e1360dd3bd0f516b0377cd689f5a128f31028567b3d2"
+  },
+  "verified_files": {
+    "scans": 34,
+    "outcomes": 11
+  },
+  "matched_transitions": 68,
+  "per_transition": [
+    {
+      "from_slot": 8,
+      "to_slot": 9,
+      "matched": 20,
+      "all": {
+        "n": 20,
+        "omitted": 0,
+        "spearman_15min": {
+          "snapshot_score": 0.34674692185126266,
+          "score_change": 0.3775855851829368,
+          "own_change": 0.476118875340237,
+          "pressure_improvement": 0.3219255586818664,
+          "burden_improvement": 0.779240371014985
+        }
+      },
+      "without_LINK": {
+        "n": 19,
+        "omitted": 0,
+        "spearman_15min": {
+          "snapshot_score": 0.24133394161796187,
+          "score_change": 0.3466432979603452,
+          "own_change": 0.40982891176577524,
+          "pressure_improvement": 0.21412902456284616,
+          "burden_improvement": 0.7634928334822794
+        }
+      }
+    },
+    {
+      "from_slot": 9,
+      "to_slot": 10,
+      "matched": 20,
+      "all": {
+        "n": 20,
+        "omitted": 0,
+        "spearman_15min": {
+          "snapshot_score": 0.35037593984962406,
+          "score_change": 0.43909774436090226,
+          "own_change": 0.04661654135338346,
+          "pressure_improvement": 0.06466165413533835,
+          "burden_improvement": -0.22556390977443608
+        }
+      },
+      "without_LINK": {
+        "n": 19,
+        "omitted": 0,
+        "spearman_15min": {
+          "snapshot_score": 0.24210526315789474,
+          "score_change": 0.4,
+          "own_change": 0.10701754385964912,
+          "pressure_improvement": 0.16666666666666666,
+          "burden_improvement": -0.19824561403508772
+        }
+      }
+    },
+    {
+      "from_slot": 10,
+      "to_slot": 11,
+      "matched": 28,
+      "all": {
+        "n": 28,
+        "omitted": 0,
+        "spearman_15min": {
+          "snapshot_score": 0.40831964969896006,
+          "score_change": -0.2594417077175698,
+          "own_change": -0.11384783798576902,
+          "pressure_improvement": -0.08757525998905309,
+          "burden_improvement": 0.17022441160372195
+        }
+      },
+      "without_LINK": {
+        "n": 27,
+        "omitted": 0,
+        "spearman_15min": {
+          "snapshot_score": 0.34004884004884006,
+          "score_change": -0.17399267399267399,
+          "own_change": -0.036019536019536016,
+          "pressure_improvement": -0.08241758241758242,
+          "burden_improvement": 0.2026862026862027
+        }
+      }
+    }
+  ],
+  "median_within_slot_spearman": {
+    "snapshot_score": 0.35037593984962406,
+    "score_change": 0.3775855851829368,
+    "own_change": 0.04661654135338346,
+    "pressure_improvement": 0.06466165413533835,
+    "burden_improvement": 0.17022441160372195
+  },
+  "median_without_LINK": {
+    "snapshot_score": 0.24210526315789474,
+    "score_change": 0.3466432979603452,
+    "own_change": 0.10701754385964912,
+    "pressure_improvement": 0.16666666666666666,
+    "burden_improvement": 0.2026862026862027
+  },
+  "three_slot_comparisons": [
+    {
+      "slots": [
+        8,
+        9,
+        10
+      ],
+      "candidates": [
+        {
+          "symbol": "LINK/USD",
+          "snapshot_score": 6.6213,
+          "setup_persistence": 3,
+          "liquidity_stability": 0.996037312196599,
+          "burden_improvement": 0.06488140977609003,
+          "snapshot_score_percentile": 1.0,
+          "setup_persistence_percentile": 1.0,
+          "liquidity_stability_percentile": 1.0,
+          "burden_improvement_percentile": 1.0,
+          "ripeness_score": 1.0
+        },
+        {
+          "symbol": "UNI/USD",
+          "snapshot_score": 1.9639,
+          "setup_persistence": 1,
+          "liquidity_stability": 0.9927362956538851,
+          "burden_improvement": 0.06375167445564922,
+          "snapshot_score_percentile": 0.0,
+          "setup_persistence_percentile": 0.25,
+          "liquidity_stability_percentile": 0.0,
+          "burden_improvement_percentile": 0.5,
+          "ripeness_score": 0.125
+        },
+        {
+          "symbol": "WIF/USD",
+          "snapshot_score": 2.9376,
+          "setup_persistence": 1,
+          "liquidity_stability": 0.9946518725537205,
+          "burden_improvement": -0.02302310714506306,
+          "snapshot_score_percentile": 0.5,
+          "setup_persistence_percentile": 0.25,
+          "liquidity_stability_percentile": 0.5,
+          "burden_improvement_percentile": 0.0,
+          "ripeness_score": 0.375
+        }
+      ],
+      "choices": {
+        "B": "LINK/USD",
+        "C": "LINK/USD"
+      },
+      "status": "OBSERVED",
+      "arms": {
+        "B": {
+          "symbol": "LINK/USD",
+          "net_bps": {
+            "5": -20.66,
+            "15": 42.65,
+            "30": -18.29
+          }
+        },
+        "C": {
+          "symbol": "LINK/USD",
+          "net_bps": {
+            "5": -20.66,
+            "15": 42.65,
+            "30": -18.29
+          }
+        }
+      },
+      "delta_bps": {
+        "5": 0.0,
+        "15": 0.0,
+        "30": 0.0
+      }
+    },
+    {
+      "slots": [
+        9,
+        10,
+        11
+      ],
+      "candidates": [
+        {
+          "symbol": "ARB/USD",
+          "snapshot_score": 0.3488,
+          "setup_persistence": 1,
+          "liquidity_stability": 0.9811266135721038,
+          "burden_improvement": -0.034590460057737804,
+          "snapshot_score_percentile": 0.0,
+          "setup_persistence_percentile": 0.0,
+          "liquidity_stability_percentile": 0.0,
+          "burden_improvement_percentile": 0.0,
+          "ripeness_score": 0.0
+        },
+        {
+          "symbol": "LINK/USD",
+          "snapshot_score": 3.796,
+          "setup_persistence": 3,
+          "liquidity_stability": 0.9948276310575566,
+          "burden_improvement": -0.021040291126872224,
+          "snapshot_score_percentile": 1.0,
+          "setup_persistence_percentile": 1.0,
+          "liquidity_stability_percentile": 1.0,
+          "burden_improvement_percentile": 0.5,
+          "ripeness_score": 0.9166666666666667
+        },
+        {
+          "symbol": "UNI/USD",
+          "snapshot_score": 0.472,
+          "setup_persistence": 2,
+          "liquidity_stability": 0.9874076495493695,
+          "burden_improvement": -0.016217364979972504,
+          "snapshot_score_percentile": 0.5,
+          "setup_persistence_percentile": 0.5,
+          "liquidity_stability_percentile": 0.5,
+          "burden_improvement_percentile": 1.0,
+          "ripeness_score": 0.5833333333333333
+        }
+      ],
+      "choices": {
+        "B": "LINK/USD",
+        "C": "LINK/USD"
+      },
+      "status": "OBSERVED",
+      "arms": {
+        "B": {
+          "symbol": "LINK/USD",
+          "net_bps": {
+            "5": -24.84,
+            "15": 37.97,
+            "30": -36.67
+          }
+        },
+        "C": {
+          "symbol": "LINK/USD",
+          "net_bps": {
+            "5": -24.84,
+            "15": 37.97,
+            "30": -36.67
+          }
+        }
+      },
+      "delta_bps": {
+        "5": 0.0,
+        "15": 0.0,
+        "30": 0.0
+      }
+    }
+  ],
+  "rows": [
+    {
+      "symbol": "ADA/USD",
+      "slot": 9,
+      "snapshot_score": -1.4119,
+      "score_change": 0.5986,
+      "own_change": 1.5399225593754466,
+      "reference_change": -1.4155565913241486,
+      "membership_contrast": 0.474359539408399,
+      "pressure_improvement": 0.07659793717921248,
+      "burden_improvement": 0.07659793717921248,
+      "setup": false,
+      "net_bps": {
+        "5": -65.27,
+        "15": -61.81,
+        "30": -95.74
+      }
+    },
+    {
+      "symbol": "ARB/USD",
+      "slot": 9,
+      "snapshot_score": -1.2223,
+      "score_change": -0.698,
+      "own_change": 0.22371503131486203,
+      "reference_change": -1.4992248195946891,
+      "membership_contrast": 0.5778080098668869,
+      "pressure_improvement": 0.01913500450651706,
+      "burden_improvement": 0.01913500450651706,
+      "setup": false,
+      "net_bps": {
+        "5": -57.17,
+        "15": -42.84,
+        "30": -81.64
+      }
+    },
+    {
+      "symbol": "BAT/USD",
+      "slot": 9,
+      "snapshot_score": 1.2819,
+      "score_change": -1.5233999999999999,
+      "own_change": 0.5056179398935362,
+      "reference_change": -2.4852505802184544,
+      "membership_contrast": 0.45586366732747696,
+      "pressure_improvement": 0.0081331217356988,
+      "burden_improvement": -0.07489481874284876,
+      "setup": true,
+      "net_bps": {
+        "5": -78.45,
+        "15": -86.08,
+        "30": -112.18
+      }
+    },
+    {
+      "symbol": "BCH/USD",
+      "slot": 9,
+      "snapshot_score": -4.0408,
+      "score_change": 0.24019999999999975,
+      "own_change": 1.009653481835112,
+      "reference_change": -0.9468580217828304,
+      "membership_contrast": 0.17723190529201316,
+      "pressure_improvement": 0.017823679042552998,
+      "burden_improvement": 0.017823679042552998,
+      "setup": false,
+      "net_bps": {
+        "5": -83.69,
+        "15": -81.57,
+        "30": -134.36
+      }
+    },
+    {
+      "symbol": "BTC/USD",
+      "slot": 9,
+      "snapshot_score": 0.5396,
+      "score_change": 0.12249999999999994,
+      "own_change": 2.104083702902203,
+      "reference_change": -1.8172832282856823,
+      "membership_contrast": -0.16413520561244724,
+      "pressure_improvement": 0.004129565531124424,
+      "burden_improvement": 0.10897907218273217,
+      "setup": true,
+      "net_bps": {
+        "5": -39.24,
+        "15": -38.35,
+        "30": -52.77
+      }
+    },
+    {
+      "symbol": "CRV/USD",
+      "slot": 9,
+      "snapshot_score": -1.307,
+      "score_change": 0.6068,
+      "own_change": 0.95517520086099,
+      "reference_change": -1.1356338868363998,
+      "membership_contrast": 0.7874759832369173,
+      "pressure_improvement": 0.06148029590366488,
+      "burden_improvement": 0.06148029590366488,
+      "setup": true,
+      "net_bps": {
+        "5": -57.32,
+        "15": -57.0,
+        "30": -100.3
+      }
+    },
+    {
+      "symbol": "DOGE/USD",
+      "slot": 9,
+      "snapshot_score": -2.0533,
+      "score_change": -1.0443000000000002,
+      "own_change": 0.5163168803773264,
+      "reference_change": -1.7635039103350048,
+      "membership_contrast": 0.20303083405045802,
+      "pressure_improvement": 0.0047550943449314875,
+      "burden_improvement": 0.0047550943449314875,
+      "setup": false,
+      "net_bps": {
+        "5": -61.91,
+        "15": -39.63,
+        "30": -65.1
+      }
+    },
+    {
+      "symbol": "ETH/USD",
+      "slot": 9,
+      "snapshot_score": -0.8347,
+      "score_change": 0.26580000000000004,
+      "own_change": 1.7774235762817427,
+      "reference_change": -1.76102789485252,
+      "membership_contrast": 0.24953389962749836,
+      "pressure_improvement": -0.0059852825411566,
+      "burden_improvement": 0.058160216185115576,
+      "setup": false,
+      "net_bps": {
+        "5": -38.08,
+        "15": -38.38,
+        "30": -46.07
+      }
+    },
+    {
+      "symbol": "GRT/USD",
+      "slot": 9,
+      "snapshot_score": 0.1844,
+      "score_change": 0.2089,
+      "own_change": 1.379540195719805,
+      "reference_change": -1.8205936439002925,
+      "membership_contrast": 0.6495695111111535,
+      "pressure_improvement": -0.007920645740558285,
+      "burden_improvement": -0.04882831975995583,
+      "setup": false,
+      "net_bps": {
+        "5": -66.56,
+        "15": -70.99,
+        "30": -102.21
+      }
+    },
+    {
+      "symbol": "HYPE/USD",
+      "slot": 9,
+      "snapshot_score": 7.2763,
+      "score_change": 5.0159,
+      "own_change": 8.731348664582299,
+      "reference_change": -3.5206149211926263,
+      "membership_contrast": -0.19496805054358862,
+      "pressure_improvement": 0.3366575849434358,
+      "burden_improvement": 0.3366575849434358,
+      "setup": true,
+      "net_bps": {
+        "5": -61.86,
+        "15": -24.06,
+        "30": -45.18
+      }
+    },
+    {
+      "symbol": "LINK/USD",
+      "slot": 9,
+      "snapshot_score": 5.4064,
+      "score_change": 0.7164999999999999,
+      "own_change": 3.0747038828046205,
+      "reference_change": -3.101940868658569,
+      "membership_contrast": 0.7435273772831661,
+      "pressure_improvement": 0.08581378365613557,
+      "burden_improvement": 0.08581378365613557,
+      "setup": true,
+      "net_bps": {
+        "5": -23.49,
+        "15": 33.42,
+        "30": -19.29
+      }
+    },
+    {
+      "symbol": "LTC/USD",
+      "slot": 9,
+      "snapshot_score": -0.5418,
+      "score_change": 1.4152,
+      "own_change": 2.444708916182923,
+      "reference_change": -1.553932118596668,
+      "membership_contrast": 0.525074791512883,
+      "pressure_improvement": 0.00045919158750096223,
+      "burden_improvement": 0.00045919158750096223,
+      "setup": false,
+      "net_bps": {
+        "5": -97.23,
+        "15": -81.57,
+        "30": -113.2
+      }
+    },
+    {
+      "symbol": "PEPE/USD",
+      "slot": 9,
+      "snapshot_score": 0.1971,
+      "score_change": 0.6264000000000001,
+      "own_change": 1.3983659455633417,
+      "reference_change": -1.49182887570622,
+      "membership_contrast": 0.720100712734197,
+      "pressure_improvement": -1.036894077074886,
+      "burden_improvement": 0.3012446333290794,
+      "setup": false,
+      "net_bps": {
+        "5": -50.0,
+        "15": -35.05,
+        "30": -79.9
+      }
+    },
+    {
+      "symbol": "RENDER/USD",
+      "slot": 9,
+      "snapshot_score": -1.0198,
+      "score_change": 0.9478,
+      "own_change": 1.8790501092783078,
+      "reference_change": -1.4263332249698775,
+      "membership_contrast": 0.49560821945017397,
+      "pressure_improvement": -0.03053462363525261,
+      "burden_improvement": -0.03053462363525261,
+      "setup": false,
+      "net_bps": {
+        "5": -77.51,
+        "15": -70.1,
+        "30": -83.43
+      }
+    },
+    {
+      "symbol": "SOL/USD",
+      "slot": 9,
+      "snapshot_score": 1.1476,
+      "score_change": -0.17769999999999997,
+      "own_change": 1.4829252118201839,
+      "reference_change": -2.034405656031269,
+      "membership_contrast": 0.3737780494734065,
+      "pressure_improvement": 0.0012197588892539635,
+      "burden_improvement": 0.07068139027603537,
+      "setup": false,
+      "net_bps": {
+        "5": -30.45,
+        "15": -27.87,
+        "30": -42.25
+      }
+    },
+    {
+      "symbol": "SUSHI/USD",
+      "slot": 9,
+      "snapshot_score": -1.0842,
+      "score_change": -1.4508,
+      "own_change": -0.6199945793826802,
+      "reference_change": -1.5333261876374968,
+      "membership_contrast": 0.7021872614810571,
+      "pressure_improvement": -0.004781481860862025,
+      "burden_improvement": 0.021694042137485936,
+      "setup": false,
+      "net_bps": {
+        "5": -60.72,
+        "15": -68.1,
+        "30": -77.59
+      }
+    },
+    {
+      "symbol": "UNI/USD",
+      "slot": 9,
+      "snapshot_score": 0.9307,
+      "score_change": 0.6606,
+      "own_change": 2.092308096685697,
+      "reference_change": -1.9653450660822682,
+      "membership_contrast": 0.5333730731540295,
+      "pressure_improvement": 0.11895035617203009,
+      "burden_improvement": 0.11895035617203009,
+      "setup": false,
+      "net_bps": {
+        "5": -46.41,
+        "15": -19.96,
+        "30": -54.02
+      }
+    },
+    {
+      "symbol": "WIF/USD",
+      "slot": 9,
+      "snapshot_score": 0.8632,
+      "score_change": 4.8849,
+      "own_change": 5.3316426310345575,
+      "reference_change": -1.1383294725693374,
+      "membership_contrast": 0.691159595797117,
+      "pressure_improvement": 0.06586567675697846,
+      "burden_improvement": 0.06586567675697846,
+      "setup": false,
+      "net_bps": {
+        "5": -67.79,
+        "15": -58.31,
+        "30": -125.58
+      }
+    },
+    {
+      "symbol": "XRP/USD",
+      "slot": 9,
+      "snapshot_score": -0.5755,
+      "score_change": -1.8569,
+      "own_change": -0.42156173669161795,
+      "reference_change": -1.6119884590076996,
+      "membership_contrast": 0.1770396739489053,
+      "pressure_improvement": -0.030529776335820547,
+      "burden_improvement": -0.030529776335820547,
+      "setup": false,
+      "net_bps": {
+        "5": -77.6,
+        "15": -71.04,
+        "30": -89.15
+      }
+    },
+    {
+      "symbol": "XTZ/USD",
+      "slot": 9,
+      "snapshot_score": 0.7401,
+      "score_change": -0.9082000000000001,
+      "own_change": 0.780629391273893,
+      "reference_change": -2.1625976741305073,
+      "membership_contrast": 0.4741012635951315,
+      "pressure_improvement": 0.016516634600789004,
+      "burden_improvement": 0.03384564057735884,
+      "setup": false,
+      "net_bps": {
+        "5": -81.02,
+        "15": -100.19,
+        "30": -123.54
+      }
+    },
+    {
+      "symbol": "ADA/USD",
+      "slot": 10,
+      "snapshot_score": -1.7722,
+      "score_change": -0.36030000000000006,
+      "own_change": 0.46257385797392025,
+      "reference_change": -0.902845362955875,
+      "membership_contrast": 0.07956264525500996,
+      "pressure_improvement": 0.04388603982362205,
+      "burden_improvement": 0.04388603982362205,
+      "setup": false,
+      "net_bps": {
+        "5": -56.58,
+        "15": -53.81,
+        "30": -95.68
+      }
+    },
+    {
+      "symbol": "ARB/USD",
+      "slot": 10,
+      "snapshot_score": 0.4114,
+      "score_change": 1.6337,
+      "own_change": 2.2509431843751893,
+      "reference_change": -0.7733143872320418,
+      "membership_contrast": 0.1557634306595042,
+      "pressure_improvement": -0.04071847571575993,
+      "burden_improvement": -0.04071847571575993,
+      "setup": false,
+      "net_bps": {
+        "5": -66.17,
+        "15": -51.37,
+        "30": -89.77
+      }
+    },
+    {
+      "symbol": "BAT/USD",
+      "slot": 10,
+      "snapshot_score": 0.3928,
+      "score_change": -0.8891,
+      "own_change": -1.0789013444582234,
+      "reference_change": -0.6888294261718088,
+      "membership_contrast": 0.8785688719339937,
+      "pressure_improvement": -0.008815417181304852,
+      "burden_improvement": 0.006993993748138472,
+      "setup": false,
+      "net_bps": {
+        "5": -83.72,
+        "15": -93.85,
+        "30": -119.2
+      }
+    },
+    {
+      "symbol": "BCH/USD",
+      "slot": 10,
+      "snapshot_score": -4.9306,
+      "score_change": -0.8898000000000001,
+      "own_change": 0.23322111869382006,
+      "reference_change": -0.8215135498851757,
+      "membership_contrast": -0.3017198647112945,
+      "pressure_improvement": -0.03304629096648881,
+      "burden_improvement": -0.03304629096648881,
+      "setup": false,
+      "net_bps": {
+        "5": -90.06,
+        "15": -94.8,
+        "30": -150.69
+      }
+    },
+    {
+      "symbol": "BTC/USD",
+      "slot": 10,
+      "snapshot_score": 0.403,
+      "score_change": -0.13659999999999994,
+      "own_change": -0.2858284974440945,
+      "reference_change": -0.7360239614491916,
+      "membership_contrast": 0.8849173234978055,
+      "pressure_improvement": -0.008990182653402012,
+      "burden_improvement": -0.08921025862865894,
+      "setup": false,
+      "net_bps": {
+        "5": -38.92,
+        "15": -38.76,
+        "30": -53.03
+      }
+    },
+    {
+      "symbol": "DOGE/USD",
+      "slot": 10,
+      "snapshot_score": -1.4514,
+      "score_change": 0.6019000000000001,
+      "own_change": 0.814423073739996,
+      "reference_change": -0.7854978527687825,
+      "membership_contrast": 0.572096543363736,
+      "pressure_improvement": 0.029388359708162115,
+      "burden_improvement": 0.029388359708162115,
+      "setup": false,
+      "net_bps": {
+        "5": -56.29,
+        "15": -38.99,
+        "30": -67.18
+      }
+    },
+    {
+      "symbol": "ETH/USD",
+      "slot": 10,
+      "snapshot_score": -0.3251,
+      "score_change": 0.5096,
+      "own_change": 0.6748636169746708,
+      "reference_change": -0.7326139258313795,
+      "membership_contrast": 0.5678657671595527,
+      "pressure_improvement": 0.0028440398663791555,
+      "burden_improvement": -0.0017005366567945934,
+      "setup": false,
+      "net_bps": {
+        "5": -36.9,
+        "15": -39.57,
+        "30": -46.73
+      }
+    },
+    {
+      "symbol": "GRT/USD",
+      "slot": 10,
+      "snapshot_score": -0.6129,
+      "score_change": -0.7973,
+      "own_change": -0.35294891872814615,
+      "reference_change": -0.8365567467137303,
+      "membership_contrast": 0.39251834023921417,
+      "pressure_improvement": 0.006553754445848714,
+      "burden_improvement": 0.027883895049264917,
+      "setup": false,
+      "net_bps": {
+        "5": -64.69,
+        "15": -74.17,
+        "30": -108.91
+      }
+    },
+    {
+      "symbol": "LINK/USD",
+      "slot": 10,
+      "snapshot_score": 6.6213,
+      "score_change": 1.2149,
+      "own_change": 0.0818432098547196,
+      "reference_change": -0.6986119783975695,
+      "membership_contrast": 1.832163225675717,
+      "pressure_improvement": -0.02093237388004554,
+      "burden_improvement": -0.02093237388004554,
+      "setup": true,
+      "net_bps": {
+        "5": -20.66,
+        "15": 42.65,
+        "30": -18.29
+      }
+    },
+    {
+      "symbol": "LTC/USD",
+      "slot": 10,
+      "snapshot_score": -1.3944,
+      "score_change": -0.8526000000000001,
+      "own_change": -0.2825787569762678,
+      "reference_change": -0.899850272957094,
+      "membership_contrast": 0.3297317154280709,
+      "pressure_improvement": -0.007912987564513418,
+      "burden_improvement": -0.007912987564513418,
+      "setup": false,
+      "net_bps": {
+        "5": -88.41,
+        "15": -80.53,
+        "30": -116.26
+      }
+    },
+    {
+      "symbol": "ONDO/USD",
+      "slot": 10,
+      "snapshot_score": -0.8065,
+      "score_change": 0.19110000000000005,
+      "own_change": 2.016382957553331,
+      "reference_change": -1.2933437787998068,
+      "membership_contrast": -0.5317148035270942,
+      "pressure_improvement": 0.006692081222913093,
+      "burden_improvement": 0.006692081222913093,
+      "setup": false,
+      "net_bps": {
+        "5": -77.47,
+        "15": -82.15,
+        "30": -137.96
+      }
+    },
+    {
+      "symbol": "PEPE/USD",
+      "slot": 10,
+      "snapshot_score": 4.5457,
+      "score_change": 4.3486,
+      "own_change": 4.899762934453332,
+      "reference_change": -0.8271088841647769,
+      "membership_contrast": 0.2764000880970492,
+      "pressure_improvement": -0.0003188815171002446,
+      "burden_improvement": 0.048383213859989616,
+      "setup": false,
+      "net_bps": {
+        "5": -20.1,
+        "15": -50.0,
+        "30": -79.9
+      }
+    },
+    {
+      "symbol": "POL/USD",
+      "slot": 10,
+      "snapshot_score": -3.0806,
+      "score_change": 0.39880000000000004,
+      "own_change": 1.3231887996250926,
+      "reference_change": -0.8881947451182726,
+      "membership_contrast": -0.03515291494517804,
+      "pressure_improvement": 0.03578037184969762,
+      "burden_improvement": 0.03578037184969762,
+      "setup": false,
+      "net_bps": {
+        "5": -79.24,
+        "15": -83.48,
+        "30": -105.78
+      }
+    },
+    {
+      "symbol": "RENDER/USD",
+      "slot": 10,
+      "snapshot_score": -0.9251,
+      "score_change": 0.0947,
+      "own_change": 0.7278191646131338,
+      "reference_change": -0.8111146747955146,
+      "membership_contrast": 0.1776376817808402,
+      "pressure_improvement": 0.005676758974990093,
+      "burden_improvement": 0.005676758974990093,
+      "setup": false,
+      "net_bps": {
+        "5": -64.08,
+        "15": -67.14,
+        "30": -85.36
+      }
+    },
+    {
+      "symbol": "SOL/USD",
+      "slot": 10,
+      "snapshot_score": 1.2972,
+      "score_change": 0.14959999999999996,
+      "own_change": 0.07901221492555296,
+      "reference_change": -0.7053582746021844,
+      "membership_contrast": 0.7754292194228045,
+      "pressure_improvement": 0.012874728751124831,
+      "burden_improvement": -0.08476306894537777,
+      "setup": false,
+      "net_bps": {
+        "5": -33.25,
+        "15": -30.91,
+        "30": -49.94
+      }
+    },
+    {
+      "symbol": "SUSHI/USD",
+      "slot": 10,
+      "snapshot_score": -1.7984,
+      "score_change": -0.7142,
+      "own_change": 0.33626229624311016,
+      "reference_change": -0.8032232780912536,
+      "membership_contrast": -0.24710044433778067,
+      "pressure_improvement": -0.005515929613715942,
+      "burden_improvement": -0.04710643793832847,
+      "setup": false,
+      "net_bps": {
+        "5": -57.86,
+        "15": -67.46,
+        "30": -81.65
+      }
+    },
+    {
+      "symbol": "UNI/USD",
+      "slot": 10,
+      "snapshot_score": 1.9639,
+      "score_change": 1.0332,
+      "own_change": 1.083756941128703,
+      "reference_change": -0.7750862750146614,
+      "membership_contrast": 0.7239334130338182,
+      "pressure_improvement": -0.05519868171638087,
+      "burden_improvement": -0.05519868171638087,
+      "setup": true,
+      "net_bps": {
+        "5": -34.06,
+        "15": -14.78,
+        "30": -60.95
+      }
+    },
+    {
+      "symbol": "WIF/USD",
+      "slot": 10,
+      "snapshot_score": 2.9376,
+      "score_change": 2.0744000000000002,
+      "own_change": 2.4997722150052355,
+      "reference_change": -0.7704890464273851,
+      "membership_contrast": 0.3449776437549572,
+      "pressure_improvement": -0.08888878390204152,
+      "burden_improvement": -0.08888878390204152,
+      "setup": true,
+      "net_bps": {
+        "5": -79.25,
+        "15": -95.62,
+        "30": -157.74
+      }
+    },
+    {
+      "symbol": "XRP/USD",
+      "slot": 10,
+      "snapshot_score": -0.1098,
+      "score_change": 0.4657,
+      "own_change": 0.9059970813588725,
+      "reference_change": -0.7816262382241977,
+      "membership_contrast": 0.3414014928649484,
+      "pressure_improvement": 0.052482634162590136,
+      "burden_improvement": 0.052482634162590136,
+      "setup": false,
+      "net_bps": {
+        "5": -70.96,
+        "15": -68.4,
+        "30": -88.07
+      }
+    },
+    {
+      "symbol": "XTZ/USD",
+      "slot": 10,
+      "snapshot_score": 0.4795,
+      "score_change": -0.2606,
+      "own_change": -0.1732839325821193,
+      "reference_change": -0.6850785567291302,
+      "membership_contrast": 0.5973198036997397,
+      "pressure_improvement": -0.012754045623428745,
+      "burden_improvement": 0.01947867174237472,
+      "setup": false,
+      "net_bps": {
+        "5": -85.76,
+        "15": -111.13,
+        "30": -123.86
+      }
+    },
+    {
+      "symbol": "AAVE/USD",
+      "slot": 11,
+      "snapshot_score": 1.1142,
+      "score_change": -0.7156,
+      "own_change": 2.151487840516359,
+      "reference_change": -1.9123650860284196,
+      "membership_contrast": -0.9553244684515849,
+      "pressure_improvement": -0.022877809075158795,
+      "burden_improvement": -0.022877809075158795,
+      "setup": true,
+      "net_bps": {
+        "5": -49.52,
+        "15": -50.78,
+        "30": -85.71
+      }
+    },
+    {
+      "symbol": "ADA/USD",
+      "slot": 11,
+      "snapshot_score": -1.0128,
+      "score_change": 0.7594000000000001,
+      "own_change": 3.267633625487635,
+      "reference_change": -2.0813357274805977,
+      "membership_contrast": -0.42642262714109413,
+      "pressure_improvement": -0.030624111646995855,
+      "burden_improvement": -0.030624111646995855,
+      "setup": false,
+      "net_bps": {
+        "5": -64.75,
+        "15": -69.17,
+        "30": -107.71
+      }
+    },
+    {
+      "symbol": "ARB/USD",
+      "slot": 11,
+      "snapshot_score": 0.3488,
+      "score_change": -0.06259999999999999,
+      "own_change": 2.8796166628914164,
+      "reference_change": -1.9623110276069076,
+      "membership_contrast": -0.9794228601313253,
+      "pressure_improvement": 0.0061280156580221234,
+      "burden_improvement": 0.0061280156580221234,
+      "setup": true,
+      "net_bps": {
+        "5": -67.14,
+        "15": -55.34,
+        "30": -96.3
+      }
+    },
+    {
+      "symbol": "AVAX/USD",
+      "slot": 11,
+      "snapshot_score": -1.8614,
+      "score_change": 0.7634999999999998,
+      "own_change": 3.5649073510140594,
+      "reference_change": -2.083366004980816,
+      "membership_contrast": -0.7182315497413324,
+      "pressure_improvement": 0.10171245383108563,
+      "burden_improvement": 0.10171245383108563,
+      "setup": true,
+      "net_bps": {
+        "5": -79.43,
+        "15": -81.01,
+        "30": -106.18
+      }
+    },
+    {
+      "symbol": "BAT/USD",
+      "slot": 11,
+      "snapshot_score": -0.6864,
+      "score_change": -1.0792,
+      "own_change": 1.6689249354418239,
+      "reference_change": -2.0413662588380954,
+      "membership_contrast": -0.706645299427888,
+      "pressure_improvement": 0.0017282344064479815,
+      "burden_improvement": -0.0017307341449638303,
+      "setup": false,
+      "net_bps": {
+        "5": -88.78,
+        "15": -103.26,
+        "30": -126.95
+      }
+    },
+    {
+      "symbol": "BCH/USD",
+      "slot": 11,
+      "snapshot_score": -4.2788,
+      "score_change": 0.6517999999999997,
+      "own_change": 2.304057939865247,
+      "reference_change": -2.5187109605526987,
+      "membership_contrast": 0.8664087494913655,
+      "pressure_improvement": 0.041813185107854034,
+      "burden_improvement": 0.041813185107854034,
+      "setup": false,
+      "net_bps": {
+        "5": -82.25,
+        "15": -98.62,
+        "30": -154.76
+      }
+    },
+    {
+      "symbol": "BONK/USD",
+      "slot": 11,
+      "snapshot_score": 0.52,
+      "score_change": 1.7574,
+      "own_change": 4.8336536627677384,
+      "reference_change": -2.0105639801054394,
+      "membership_contrast": -1.0659708427550603,
+      "pressure_improvement": -0.0036630772380439325,
+      "burden_improvement": 0.058097509819674764,
+      "setup": true,
+      "net_bps": {
+        "5": -122.76,
+        "15": -147.09,
+        "30": -147.09
+      }
+    },
+    {
+      "symbol": "BTC/USD",
+      "slot": 11,
+      "snapshot_score": 0.6042,
+      "score_change": 0.20119999999999993,
+      "own_change": 2.693579555311347,
+      "reference_change": -2.0723238328633324,
+      "membership_contrast": -0.4194481491218559,
+      "pressure_improvement": -0.0023718026323091834,
+      "burden_improvement": 0.11120311480730849,
+      "setup": true,
+      "net_bps": {
+        "5": -41.93,
+        "15": -42.83,
+        "30": -57.93
+      }
+    },
+    {
+      "symbol": "DOGE/USD",
+      "slot": 11,
+      "snapshot_score": -2.8859,
+      "score_change": -1.4344999999999999,
+      "own_change": 0.7437597270167822,
+      "reference_change": -2.16450347316127,
+      "membership_contrast": -0.013049149941562949,
+      "pressure_improvement": -0.0579561449961985,
+      "burden_improvement": -0.0579561449961985,
+      "setup": false,
+      "net_bps": {
+        "5": -56.36,
+        "15": -45.06,
+        "30": -76.55
+      }
+    },
+    {
+      "symbol": "DOT/USD",
+      "slot": 11,
+      "snapshot_score": -1.5211,
+      "score_change": 0.06950000000000012,
+      "own_change": 2.2340461301224925,
+      "reference_change": -2.2397279052748016,
+      "membership_contrast": 0.07473237489119824,
+      "pressure_improvement": 0.003896638587834955,
+      "burden_improvement": 0.033673846079653735,
+      "setup": false,
+      "net_bps": {
+        "5": -55.16,
+        "15": -56.22,
+        "30": -88.67
+      }
+    },
+    {
+      "symbol": "ETH/USD",
+      "slot": 11,
+      "snapshot_score": -1.0988,
+      "score_change": -0.7737,
+      "own_change": 1.7513058465977587,
+      "reference_change": -2.052827043978763,
+      "membership_contrast": -0.4724530125003066,
+      "pressure_improvement": 0.004091971725479482,
+      "burden_improvement": 0.025943623302805197,
+      "setup": false,
+      "net_bps": {
+        "5": -43.2,
+        "15": -44.28,
+        "30": -54.21
+      }
+    },
+    {
+      "symbol": "FIL/USD",
+      "slot": 11,
+      "snapshot_score": -1.137,
+      "score_change": -2.7950999999999997,
+      "own_change": -0.39008062916904096,
+      "reference_change": -2.0615405148061594,
+      "membership_contrast": -0.34302703397436984,
+      "pressure_improvement": 0.0018234509849648362,
+      "burden_improvement": 0.0018234509849648362,
+      "setup": false,
+      "net_bps": {
+        "5": -67.23,
+        "15": -99.78,
+        "30": -123.75
+      }
+    },
+    {
+      "symbol": "GRT/USD",
+      "slot": 11,
+      "snapshot_score": -1.1141,
+      "score_change": -0.5012000000000001,
+      "own_change": 1.9916509405268121,
+      "reference_change": -2.083068294418026,
+      "membership_contrast": -0.4096900175926307,
+      "pressure_improvement": -0.009632006500658097,
+      "burden_improvement": 0.013428453567875254,
+      "setup": false,
+      "net_bps": {
+        "5": -67.54,
+        "15": -84.43,
+        "30": -111.55
+      }
+    },
+    {
+      "symbol": "LDO/USD",
+      "slot": 11,
+      "snapshot_score": -1.574,
+      "score_change": 0.3044,
+      "own_change": 2.7076059343463337,
+      "reference_change": -2.159794674365063,
+      "membership_contrast": -0.2427299240578749,
+      "pressure_improvement": -0.0363597194560612,
+      "burden_improvement": -0.0363597194560612,
+      "setup": false,
+      "net_bps": {
+        "5": -101.39,
+        "15": -96.25,
+        "30": -119.17
+      }
+    },
+    {
+      "symbol": "LINK/USD",
+      "slot": 11,
+      "snapshot_score": 3.796,
+      "score_change": -2.8253,
+      "own_change": 0.6559822695112225,
+      "reference_change": -1.38652344783597,
+      "membership_contrast": -2.0956254351703514,
+      "pressure_improvement": -0.00010791724682668313,
+      "burden_improvement": -0.00010791724682668313,
+      "setup": true,
+      "net_bps": {
+        "5": -24.84,
+        "15": 37.97,
+        "30": -36.67
+      }
+    },
+    {
+      "symbol": "LTC/USD",
+      "slot": 11,
+      "snapshot_score": -2.2752,
+      "score_change": -0.8807999999999998,
+      "own_change": 1.211050883304981,
+      "reference_change": -2.142392322972341,
+      "membership_contrast": 0.05074606422939741,
+      "pressure_improvement": -0.033708130572307926,
+      "burden_improvement": -0.033708130572307926,
+      "setup": false,
+      "net_bps": {
+        "5": -104.08,
+        "15": -92.04,
+        "30": -124.07
+      }
+    },
+    {
+      "symbol": "ONDO/USD",
+      "slot": 11,
+      "snapshot_score": -0.9318,
+      "score_change": -0.12529999999999997,
+      "own_change": 1.9102016191091267,
+      "reference_change": -1.9450694148375003,
+      "membership_contrast": -0.09096520763616164,
+      "pressure_improvement": 0.022123834987961777,
+      "burden_improvement": 0.022123834987961777,
+      "setup": false,
+      "net_bps": {
+        "5": -69.5,
+        "15": -100.58,
+        "30": -143.49
+      }
+    },
+    {
+      "symbol": "PEPE/USD",
+      "slot": 11,
+      "snapshot_score": 2.9079,
+      "score_change": -1.6378,
+      "own_change": 1.586260062361492,
+      "reference_change": -1.5923191511770254,
+      "membership_contrast": -1.631589003602075,
+      "pressure_improvement": 0.010040243133840665,
+      "burden_improvement": 0.0,
+      "setup": true,
+      "net_bps": {
+        "5": -20.1,
+        "15": -50.0,
+        "30": -79.9
+      }
+    },
+    {
+      "symbol": "POL/USD",
+      "slot": 11,
+      "snapshot_score": -3.7855,
+      "score_change": -0.7048999999999999,
+      "own_change": 1.0356846827823716,
+      "reference_change": -2.311909477631695,
+      "membership_contrast": 0.5707700888020206,
+      "pressure_improvement": -0.025396132847067543,
+      "burden_improvement": -0.025396132847067543,
+      "setup": false,
+      "net_bps": {
+        "5": -88.79,
+        "15": -96.96,
+        "30": -114.46
+      }
+    },
+    {
+      "symbol": "RENDER/USD",
+      "slot": 11,
+      "snapshot_score": -1.1286,
+      "score_change": -0.20350000000000001,
+      "own_change": 2.138251911816525,
+      "reference_change": -2.1058025819442987,
+      "membership_contrast": -0.235765815741029,
+      "pressure_improvement": -0.013314738149481364,
+      "burden_improvement": -0.013314738149481364,
+      "setup": false,
+      "net_bps": {
+        "5": -64.09,
+        "15": -78.65,
+        "30": -90.61
+      }
+    },
+    {
+      "symbol": "SHIB/USD",
+      "slot": 11,
+      "snapshot_score": 0.2347,
+      "score_change": -1.7899,
+      "own_change": 0.7427476981737446,
+      "reference_change": -1.9437076308367098,
+      "membership_contrast": -0.589117757009864,
+      "pressure_improvement": 0.0001292538138044641,
+      "burden_improvement": -0.0011591286161682368,
+      "setup": false,
+      "net_bps": {
+        "5": -35.9,
+        "15": -35.9,
+        "30": -64.1
+      }
+    },
+    {
+      "symbol": "SOL/USD",
+      "slot": 11,
+      "snapshot_score": 0.814,
+      "score_change": -0.48319999999999996,
+      "own_change": 2.2864800081431187,
+      "reference_change": -1.9645338652873612,
+      "membership_contrast": -0.8047504687214498,
+      "pressure_improvement": -0.01046146618946775,
+      "burden_improvement": 0.1589548694560351,
+      "setup": true,
+      "net_bps": {
+        "5": -28.22,
+        "15": -28.93,
+        "30": -49.21
+      }
+    },
+    {
+      "symbol": "SUSHI/USD",
+      "slot": 11,
+      "snapshot_score": -1.2982,
+      "score_change": 0.5002,
+      "own_change": 2.8001438555868794,
+      "reference_change": -2.268562877850238,
+      "membership_contrast": -0.03127658103477807,
+      "pressure_improvement": 0.0016706391209762028,
+      "burden_improvement": 0.0936698812583775,
+      "setup": false,
+      "net_bps": {
+        "5": -49.29,
+        "15": -53.82,
+        "30": -83.73
+      }
+    },
+    {
+      "symbol": "UNI/USD",
+      "slot": 11,
+      "snapshot_score": 0.472,
+      "score_change": -1.4919,
+      "own_change": 1.425260907772035,
+      "reference_change": -1.831426299257728,
+      "membership_contrast": -1.0853379709188506,
+      "pressure_improvement": 0.03898131673640837,
+      "burden_improvement": 0.03898131673640837,
+      "setup": true,
+      "net_bps": {
+        "5": -29.14,
+        "15": -31.12,
+        "30": -66.02
+      }
+    },
+    {
+      "symbol": "WIF/USD",
+      "slot": 11,
+      "snapshot_score": 0.869,
+      "score_change": -2.0686,
+      "own_change": 0.22690336691405455,
+      "reference_change": -1.8575041096709477,
+      "membership_contrast": -0.43748639124383726,
+      "pressure_improvement": 0.040184478144880964,
+      "burden_improvement": 0.040184478144880964,
+      "setup": false,
+      "net_bps": {
+        "5": -68.91,
+        "15": -82.58,
+        "30": -142.56
+      }
+    },
+    {
+      "symbol": "XRP/USD",
+      "slot": 11,
+      "snapshot_score": 0.7576,
+      "score_change": 0.8674000000000001,
+      "own_change": 3.3718583401216526,
+      "reference_change": -2.1256156517286415,
+      "membership_contrast": -0.37947209183507974,
+      "pressure_improvement": 0.013277384290325767,
+      "burden_improvement": 0.013277384290325767,
+      "setup": false,
+      "net_bps": {
+        "5": -67.95,
+        "15": -70.6,
+        "30": -90.74
+      }
+    },
+    {
+      "symbol": "XTZ/USD",
+      "slot": 11,
+      "snapshot_score": -0.2437,
+      "score_change": -0.7232,
+      "own_change": 1.936591084217178,
+      "reference_change": -2.0403413007415665,
+      "membership_contrast": -0.6194444487731725,
+      "pressure_improvement": 0.006828287131783961,
+      "burden_improvement": -0.025172105292394553,
+      "setup": false,
+      "net_bps": {
+        "5": -108.57,
+        "15": -116.65,
+        "30": -128.99
+      }
+    },
+    {
+      "symbol": "YFI/USD",
+      "slot": 11,
+      "snapshot_score": 0.5215,
+      "score_change": 0.5473,
+      "own_change": 3.2666318017034763,
+      "reference_change": -2.0366850980222044,
+      "membership_contrast": -0.6830821282737656,
+      "pressure_improvement": -0.004388551008524755,
+      "burden_improvement": -0.004360894225665324,
+      "setup": true,
+      "net_bps": {
+        "5": -50.98,
+        "15": -59.82,
+        "30": -74.73
+      }
+    }
+  ],
+  "limitations": [
+    "Known discovery outcomes; no prospective claims.",
+    "Own change uses matched reference distributions including target; algebraic not causal.",
+    "All correlations use within-transition matched complete cases; no pooled independence or p-values.",
+    "LINK deletion is post-hoc sensitivity, not a selection rule.",
+    "Overlapping windows, one session, same symbols; no independent sample claim.",
+    "Hypothetical common-deadline net return with scan costs, no fills; legacy record linkage rather than explicit per-outcome provenance.",
+    "Three-slot B/C formula unchanged, extended to all available consecutive rankable windows retrospectively; no thresholds changed."
+  ]
+}

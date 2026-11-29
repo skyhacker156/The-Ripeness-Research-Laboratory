@@ -1,0 +1,14 @@
+# Python 3.13.5; offline standard-library tests
+test_complete_case_and_missing (test_rapid_development.TestDevelopment.test_complete_case_and_missing) ... ok
+test_constant_factor_and_ties (test_rapid_development.TestDevelopment.test_constant_factor_and_ties) ... ok
+test_different_selections (test_rapid_development.TestDevelopment.test_different_selections) ... ok
+test_discovery_replay (test_rapid_development.TestDevelopment.test_discovery_replay) ... ok
+test_leave_link_out (test_rapid_development.TestDevelopment.test_leave_link_out) ... ok
+test_log_direction (test_rapid_development.TestDevelopment.test_log_direction) ... ok
+test_paired_missing_and_tie (test_rapid_development.TestDevelopment.test_paired_missing_and_tie) ... ok
+test_small_cohort_abstains (test_rapid_development.TestDevelopment.test_small_cohort_abstains) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.146s
+
+OK
