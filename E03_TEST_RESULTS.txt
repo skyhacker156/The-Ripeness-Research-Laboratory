@@ -1,0 +1,13 @@
+test_constant (test_rapid_redundancy.TestE03.test_constant) ... ok
+test_deterministic_order (test_rapid_redundancy.TestE03.test_deterministic_order) ... ok
+test_discovery (test_rapid_redundancy.TestE03.test_discovery) ... ok
+test_inverse (test_rapid_redundancy.TestE03.test_inverse) ... ok
+test_linear (test_rapid_redundancy.TestE03.test_linear) ... ok
+test_mismatch (test_rapid_redundancy.TestE03.test_mismatch) ... ok
+test_nonfinite (test_rapid_redundancy.TestE03.test_nonfinite) ... ok
+test_ties (test_rapid_redundancy.TestE03.test_ties) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.026s
+
+OK

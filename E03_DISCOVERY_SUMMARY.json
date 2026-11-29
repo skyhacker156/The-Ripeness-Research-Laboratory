@@ -1,0 +1,1041 @@
+{
+  "experiment": "SL-RP-002-E03-v0.1",
+  "classification": "RETROSPECTIVE_DESCRIPTIVE_ONLY",
+  "order_authority": "NONE",
+  "session_sha256": "6f36904a8fa994b9c5cb40c54c680793dcf9f83b4f8a1d876c6c3ac38ac789e2",
+  "verified_files": 34,
+  "skipped_slots": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "slots": [
+    {
+      "n": 29,
+      "symbols": [
+        "AAVE/USD",
+        "ADA/USD",
+        "ARB/USD",
+        "AVAX/USD",
+        "BAT/USD",
+        "BCH/USD",
+        "BONK/USD",
+        "BTC/USD",
+        "CRV/USD",
+        "DOGE/USD",
+        "DOT/USD",
+        "ETH/USD",
+        "FIL/USD",
+        "GRT/USD",
+        "HYPE/USD",
+        "LDO/USD",
+        "LINK/USD",
+        "LTC/USD",
+        "PEPE/USD",
+        "RENDER/USD",
+        "SHIB/USD",
+        "SKY/USD",
+        "SOL/USD",
+        "SUSHI/USD",
+        "TRUMP/USD",
+        "UNI/USD",
+        "WIF/USD",
+        "XRP/USD",
+        "XTZ/USD"
+      ],
+      "reconstruction_max_component_error": 0.0005093171788435047,
+      "pairs": {
+        "acceleration|cost_burden": {
+          "pearson": -0.026093913765091528,
+          "spearman": -0.04015272847305865,
+          "weighted_pearson": 0.02606157341027933
+        },
+        "acceleration|log_relvol": {
+          "pearson": 0.04540644378117891,
+          "spearman": 0.07311964071535682,
+          "weighted_pearson": 0.045387045395733835
+        },
+        "acceleration|momentum": {
+          "pearson": 0.7424703206322854,
+          "spearman": 0.5382625136761547,
+          "weighted_pearson": 0.7425089149373445
+        },
+        "acceleration|rs_universe": {
+          "pearson": -0.22572770895174446,
+          "spearman": -0.14262840359448442,
+          "weighted_pearson": -0.22573632231526575
+        },
+        "cost_burden|log_relvol": {
+          "pearson": 0.33051251641219564,
+          "spearman": 0.37294638670380237,
+          "weighted_pearson": -0.3305190996859385
+        },
+        "cost_burden|momentum": {
+          "pearson": -0.16628332904388246,
+          "spearman": -0.3277476987510228,
+          "weighted_pearson": 0.16625899479938547
+        },
+        "cost_burden|rs_universe": {
+          "pearson": 0.2352256483391994,
+          "spearman": 0.06945812807881774,
+          "weighted_pearson": -0.23526720032951634
+        },
+        "log_relvol|momentum": {
+          "pearson": -0.05031634672603317,
+          "spearman": -0.1479370995590844,
+          "weighted_pearson": -0.050283671408341675
+        },
+        "log_relvol|rs_universe": {
+          "pearson": 0.1727789918482768,
+          "spearman": 0.2193319058368177,
+          "weighted_pearson": 0.17280755784869806
+        },
+        "momentum|rs_universe": {
+          "pearson": 0.2706301301714473,
+          "spearman": 0.38344016485458,
+          "weighted_pearson": 0.2706528725905972
+        }
+      },
+      "identity_residuals": {
+        "rv30_minus_sqrt2_rv15_max_abs_bps": 1.0243763668427164e-06,
+        "momentum_minus_r5_max_abs": 0.0,
+        "cost_minus_spread_minus_50_max_abs_bps": 7.105427357601002e-15,
+        "rs_universe_minus_centered_r15_max_abs": 1.0000000000002411e-06,
+        "burden_minus_cost_over_rv30_max_abs": 5.729520324848636e-07
+      },
+      "relative_volume": {
+        "undefined": 21,
+        "zero": 4,
+        "positive": 4,
+        "log_factor_zero": 25,
+        "weighted_components_when_log_zero": [
+          -0.1778
+        ]
+      },
+      "ablation": {
+        "all_valid": {
+          "n": 29,
+          "baseline_top": [
+            "LINK/USD",
+            "SHIB/USD",
+            "BAT/USD",
+            "HYPE/USD",
+            "XTZ/USD"
+          ],
+          "drop": {
+            "acceleration": {
+              "top": [
+                "LINK/USD",
+                "SHIB/USD",
+                "BAT/USD",
+                "HYPE/USD",
+                "FIL/USD"
+              ],
+              "top1_changed": false,
+              "top_k_overlap": 4
+            },
+            "cost_burden": {
+              "top": [
+                "LINK/USD",
+                "SHIB/USD",
+                "BAT/USD",
+                "HYPE/USD",
+                "XRP/USD"
+              ],
+              "top1_changed": false,
+              "top_k_overlap": 4
+            },
+            "log_relvol": {
+              "top": [
+                "LINK/USD",
+                "SHIB/USD",
+                "BAT/USD",
+                "HYPE/USD",
+                "XTZ/USD"
+              ],
+              "top1_changed": false,
+              "top_k_overlap": 5
+            },
+            "momentum": {
+              "top": [
+                "LINK/USD",
+                "SHIB/USD",
+                "XRP/USD",
+                "HYPE/USD",
+                "SOL/USD"
+              ],
+              "top1_changed": false,
+              "top_k_overlap": 3
+            },
+            "rs_universe": {
+              "top": [
+                "TRUMP/USD",
+                "LINK/USD",
+                "SHIB/USD",
+                "BAT/USD",
+                "DOT/USD"
+              ],
+              "top1_changed": true,
+              "top_k_overlap": 3
+            }
+          }
+        },
+        "research_setup_spread_liquidity": {
+          "n": 2,
+          "baseline_top": [
+            "LINK/USD",
+            "FIL/USD"
+          ],
+          "drop": {
+            "acceleration": {
+              "top": [
+                "LINK/USD",
+                "FIL/USD"
+              ],
+              "top1_changed": false,
+              "top_k_overlap": 2
+            },
+            "cost_burden": {
+              "top": [
+                "LINK/USD",
+                "FIL/USD"
+              ],
+              "top1_changed": false,
+              "top_k_overlap": 2
+            },
+            "log_relvol": {
+              "top": [
+                "LINK/USD",
+                "FIL/USD"
+              ],
+              "top1_changed": false,
+              "top_k_overlap": 2
+            },
+            "momentum": {
+              "top": [
+                "LINK/USD",
+                "FIL/USD"
+              ],
+              "top1_changed": false,
+              "top_k_overlap": 2
+            },
+            "rs_universe": {
+              "top": [
+                "LINK/USD",
+                "FIL/USD"
+              ],
+              "top1_changed": false,
+              "top_k_overlap": 2
+            }
+          }
+        }
+      },
+      "slot": 8,
+      "scan_sha256": "e42c5f1aab5f5a7e6c99f7fb71cdb1b8b56da411936e820848160fc11e14d828"
+    },
+    {
+      "n": 22,
+      "symbols": [
+        "ADA/USD",
+        "ARB/USD",
+        "BAT/USD",
+        "BCH/USD",
+        "BTC/USD",
+        "CRV/USD",
+        "DOGE/USD",
+        "ETH/USD",
+        "GRT/USD",
+        "HYPE/USD",
+        "LINK/USD",
+        "LTC/USD",
+        "ONDO/USD",
+        "PEPE/USD",
+        "POL/USD",
+        "RENDER/USD",
+        "SOL/USD",
+        "SUSHI/USD",
+        "UNI/USD",
+        "WIF/USD",
+        "XRP/USD",
+        "XTZ/USD"
+      ],
+      "reconstruction_max_component_error": 0.000383951435642238,
+      "pairs": {
+        "acceleration|cost_burden": {
+          "pearson": -0.21306147074164844,
+          "spearman": -0.23094297007340486,
+          "weighted_pearson": 0.21307626427290488
+        },
+        "acceleration|log_relvol": {
+          "pearson": -0.10693307501164663,
+          "spearman": -0.08797494182793351,
+          "weighted_pearson": -0.10691260539316558
+        },
+        "acceleration|momentum": {
+          "pearson": 0.7019633976188469,
+          "spearman": 0.8362507058159232,
+          "weighted_pearson": 0.70197064794672
+        },
+        "acceleration|rs_universe": {
+          "pearson": 0.021506060317466137,
+          "spearman": 0.10446075663466968,
+          "weighted_pearson": 0.02152136839476238
+        },
+        "cost_burden|log_relvol": {
+          "pearson": 0.3720855048411509,
+          "spearman": 0.2960877074423999,
+          "weighted_pearson": -0.3720932960391715
+        },
+        "cost_burden|momentum": {
+          "pearson": -0.40080755405444496,
+          "spearman": -0.33145115753811405,
+          "weighted_pearson": 0.4007917462151466
+        },
+        "cost_burden|rs_universe": {
+          "pearson": 0.00329199368982899,
+          "spearman": -0.026538678712591756,
+          "weighted_pearson": -0.003315542557334818
+        },
+        "log_relvol|momentum": {
+          "pearson": -0.13941465397409739,
+          "spearman": -0.059595928335051736,
+          "weighted_pearson": -0.13944668491653703
+        },
+        "log_relvol|rs_universe": {
+          "pearson": 0.12664204526533618,
+          "spearman": 0.303655444373835,
+          "weighted_pearson": 0.1266459652003632
+        },
+        "momentum|rs_universe": {
+          "pearson": 0.5587626537662157,
+          "spearman": 0.4568040654997177,
+          "weighted_pearson": 0.5587704395627747
+        }
+      },
+      "identity_residuals": {
+        "rv30_minus_sqrt2_rv15_max_abs_bps": 9.886593304031521e-07,
+        "momentum_minus_r5_max_abs": 0.0,
+        "cost_minus_spread_minus_50_max_abs_bps": 7.105427357601002e-15,
+        "rs_universe_minus_centered_r15_max_abs": 1.0000000000001327e-06,
+        "burden_minus_cost_over_rv30_max_abs": 4.807333340295372e-07
+      },
+      "relative_volume": {
+        "undefined": 16,
+        "zero": 3,
+        "positive": 3,
+        "log_factor_zero": 19,
+        "weighted_components_when_log_zero": [
+          -0.184
+        ]
+      },
+      "ablation": {
+        "all_valid": {
+          "n": 22,
+          "baseline_top": [
+            "HYPE/USD",
+            "LINK/USD",
+            "BAT/USD",
+            "SOL/USD",
+            "UNI/USD"
+          ],
+          "drop": {
+            "acceleration": {
+              "top": [
+                "HYPE/USD",
+                "LINK/USD",
+                "SOL/USD",
+                "BAT/USD",
+                "XTZ/USD"
+              ],
+              "top1_changed": false,
+              "top_k_overlap": 4
+            },
+            "cost_burden": {
+              "top": [
+                "HYPE/USD",
+                "LINK/USD",
+                "BTC/USD",
+                "BAT/USD",
+                "SOL/USD"
+              ],
+              "top1_changed": false,
+              "top_k_overlap": 4
+            },
+            "log_relvol": {
+              "top": [
+                "HYPE/USD",
+                "LINK/USD",
+                "BAT/USD",
+                "UNI/USD",
+                "WIF/USD"
+              ],
+              "top1_changed": false,
+              "top_k_overlap": 4
+            },
+            "momentum": {
+              "top": [
+                "HYPE/USD",
+                "LINK/USD",
+                "WIF/USD",
+                "SOL/USD",
+                "PEPE/USD"
+              ],
+              "top1_changed": false,
+              "top_k_overlap": 3
+            },
+            "rs_universe": {
+              "top": [
+                "LINK/USD",
+                "HYPE/USD",
+                "ONDO/USD",
+                "WIF/USD",
+                "UNI/USD"
+              ],
+              "top1_changed": true,
+              "top_k_overlap": 3
+            }
+          }
+        },
+        "research_setup_spread_liquidity": {
+          "n": 2,
+          "baseline_top": [
+            "HYPE/USD",
+            "LINK/USD"
+          ],
+          "drop": {
+            "acceleration": {
+              "top": [
+                "HYPE/USD",
+                "LINK/USD"
+              ],
+              "top1_changed": false,
+              "top_k_overlap": 2
+            },
+            "cost_burden": {
+              "top": [
+                "HYPE/USD",
+                "LINK/USD"
+              ],
+              "top1_changed": false,
+              "top_k_overlap": 2
+            },
+            "log_relvol": {
+              "top": [
+                "HYPE/USD",
+                "LINK/USD"
+              ],
+              "top1_changed": false,
+              "top_k_overlap": 2
+            },
+            "momentum": {
+              "top": [
+                "HYPE/USD",
+                "LINK/USD"
+              ],
+              "top1_changed": false,
+              "top_k_overlap": 2
+            },
+            "rs_universe": {
+              "top": [
+                "LINK/USD",
+                "HYPE/USD"
+              ],
+              "top1_changed": true,
+              "top_k_overlap": 2
+            }
+          }
+        }
+      },
+      "slot": 9,
+      "scan_sha256": "5ac9e4a61a76e82bf94467603d09332f4ca92967ec9345224b4efdd5e95f2250"
+    },
+    {
+      "n": 28,
+      "symbols": [
+        "AAVE/USD",
+        "ADA/USD",
+        "ARB/USD",
+        "AVAX/USD",
+        "BAT/USD",
+        "BCH/USD",
+        "BONK/USD",
+        "BTC/USD",
+        "DOGE/USD",
+        "DOT/USD",
+        "ETH/USD",
+        "FIL/USD",
+        "GRT/USD",
+        "LDO/USD",
+        "LINK/USD",
+        "LTC/USD",
+        "ONDO/USD",
+        "PEPE/USD",
+        "POL/USD",
+        "RENDER/USD",
+        "SHIB/USD",
+        "SOL/USD",
+        "SUSHI/USD",
+        "UNI/USD",
+        "WIF/USD",
+        "XRP/USD",
+        "XTZ/USD",
+        "YFI/USD"
+      ],
+      "reconstruction_max_component_error": 0.0005253028550809002,
+      "pairs": {
+        "acceleration|cost_burden": {
+          "pearson": -0.3344175042745105,
+          "spearman": -0.23043240284619596,
+          "weighted_pearson": 0.3343700132848095
+        },
+        "acceleration|log_relvol": {
+          "pearson": -0.045653686332216434,
+          "spearman": -0.018882334492874003,
+          "weighted_pearson": -0.04562966839145007
+        },
+        "acceleration|momentum": {
+          "pearson": 0.8539588677398655,
+          "spearman": 0.6650246305418719,
+          "weighted_pearson": 0.8538604396310946
+        },
+        "acceleration|rs_universe": {
+          "pearson": -0.17886901677331826,
+          "spearman": 0.03778751935765398,
+          "weighted_pearson": -0.17891996602805008
+        },
+        "cost_burden|log_relvol": {
+          "pearson": 0.28561949655870805,
+          "spearman": 0.2760417471101104,
+          "weighted_pearson": -0.28563005908607164
+        },
+        "cost_burden|momentum": {
+          "pearson": -0.4398718407582222,
+          "spearman": -0.4318555008210181,
+          "weighted_pearson": 0.4398456524940426
+        },
+        "cost_burden|rs_universe": {
+          "pearson": -0.027177600043003212,
+          "spearman": -0.18565172553977827,
+          "weighted_pearson": 0.027162984116451124
+        },
+        "log_relvol|momentum": {
+          "pearson": -0.10236113509305798,
+          "spearman": 0.017533596314811575,
+          "weighted_pearson": -0.1023218541235679
+        },
+        "log_relvol|rs_universe": {
+          "pearson": 0.0957742297700892,
+          "spearman": 0.23660830247543632,
+          "weighted_pearson": 0.09573485305805271
+        },
+        "momentum|rs_universe": {
+          "pearson": 0.11961421568839328,
+          "spearman": 0.4923330420656657,
+          "weighted_pearson": 0.11966674119411218
+        }
+      },
+      "identity_residuals": {
+        "rv30_minus_sqrt2_rv15_max_abs_bps": 1.04814684931398e-06,
+        "momentum_minus_r5_max_abs": 0.0,
+        "cost_minus_spread_minus_50_max_abs_bps": 7.105427357601002e-15,
+        "rs_universe_minus_centered_r15_max_abs": 0.0,
+        "burden_minus_cost_over_rv30_max_abs": 5.195123322643269e-07
+      },
+      "relative_volume": {
+        "undefined": 20,
+        "zero": 4,
+        "positive": 4,
+        "log_factor_zero": 24,
+        "weighted_components_when_log_zero": [
+          -0.181
+        ]
+      },
+      "ablation": {
+        "all_valid": {
+          "n": 28,
+          "baseline_top": [
+            "LINK/USD",
+            "PEPE/USD",
+            "WIF/USD",
+            "SHIB/USD",
+            "UNI/USD"
+          ],
+          "drop": {
+            "acceleration": {
+              "top": [
+                "LINK/USD",
+                "PEPE/USD",
+                "WIF/USD",
+                "FIL/USD",
+                "AAVE/USD"
+              ],
+              "top1_changed": false,
+              "top_k_overlap": 3
+            },
+            "cost_burden": {
+              "top": [
+                "LINK/USD",
+                "PEPE/USD",
+                "BTC/USD",
+                "WIF/USD",
+                "UNI/USD"
+              ],
+              "top1_changed": false,
+              "top_k_overlap": 4
+            },
+            "log_relvol": {
+              "top": [
+                "LINK/USD",
+                "PEPE/USD",
+                "WIF/USD",
+                "SHIB/USD",
+                "UNI/USD"
+              ],
+              "top1_changed": false,
+              "top_k_overlap": 5
+            },
+            "momentum": {
+              "top": [
+                "LINK/USD",
+                "PEPE/USD",
+                "WIF/USD",
+                "AAVE/USD",
+                "FIL/USD"
+              ],
+              "top1_changed": false,
+              "top_k_overlap": 3
+            },
+            "rs_universe": {
+              "top": [
+                "LINK/USD",
+                "PEPE/USD",
+                "ONDO/USD",
+                "WIF/USD",
+                "SHIB/USD"
+              ],
+              "top1_changed": false,
+              "top_k_overlap": 4
+            }
+          }
+        },
+        "research_setup_spread_liquidity": {
+          "n": 3,
+          "baseline_top": [
+            "LINK/USD",
+            "WIF/USD",
+            "UNI/USD"
+          ],
+          "drop": {
+            "acceleration": {
+              "top": [
+                "LINK/USD",
+                "WIF/USD",
+                "UNI/USD"
+              ],
+              "top1_changed": false,
+              "top_k_overlap": 3
+            },
+            "cost_burden": {
+              "top": [
+                "LINK/USD",
+                "WIF/USD",
+                "UNI/USD"
+              ],
+              "top1_changed": false,
+              "top_k_overlap": 3
+            },
+            "log_relvol": {
+              "top": [
+                "LINK/USD",
+                "WIF/USD",
+                "UNI/USD"
+              ],
+              "top1_changed": false,
+              "top_k_overlap": 3
+            },
+            "momentum": {
+              "top": [
+                "LINK/USD",
+                "WIF/USD",
+                "UNI/USD"
+              ],
+              "top1_changed": false,
+              "top_k_overlap": 3
+            },
+            "rs_universe": {
+              "top": [
+                "LINK/USD",
+                "WIF/USD",
+                "UNI/USD"
+              ],
+              "top1_changed": false,
+              "top_k_overlap": 3
+            }
+          }
+        }
+      },
+      "slot": 10,
+      "scan_sha256": "a801ffdc4891e92b4bc77fad598be068837df428b1278eb155c94814073c8485"
+    },
+    {
+      "n": 31,
+      "symbols": [
+        "AAVE/USD",
+        "ADA/USD",
+        "ARB/USD",
+        "AVAX/USD",
+        "BAT/USD",
+        "BCH/USD",
+        "BONK/USD",
+        "BTC/USD",
+        "DOGE/USD",
+        "DOT/USD",
+        "ETH/USD",
+        "FIL/USD",
+        "GRT/USD",
+        "HYPE/USD",
+        "LDO/USD",
+        "LINK/USD",
+        "LTC/USD",
+        "ONDO/USD",
+        "PEPE/USD",
+        "POL/USD",
+        "RENDER/USD",
+        "SHIB/USD",
+        "SKY/USD",
+        "SOL/USD",
+        "SUSHI/USD",
+        "TRUMP/USD",
+        "UNI/USD",
+        "WIF/USD",
+        "XRP/USD",
+        "XTZ/USD",
+        "YFI/USD"
+      ],
+      "reconstruction_max_component_error": 0.0003642415620564998,
+      "pairs": {
+        "acceleration|cost_burden": {
+          "pearson": -0.1407406582671754,
+          "spearman": -0.10967741935483871,
+          "weighted_pearson": 0.14079216759957333
+        },
+        "acceleration|log_relvol": {
+          "pearson": 0.036062820500455936,
+          "spearman": 0.08927047058374797,
+          "weighted_pearson": 0.03603580896471467
+        },
+        "acceleration|momentum": {
+          "pearson": 0.6907477004914806,
+          "spearman": 0.7693548387096775,
+          "weighted_pearson": 0.6907874697988127
+        },
+        "acceleration|rs_universe": {
+          "pearson": 0.08328284091193679,
+          "spearman": -0.038306451612903226,
+          "weighted_pearson": 0.08333031455789772
+        },
+        "cost_burden|log_relvol": {
+          "pearson": 0.24369699918561818,
+          "spearman": 0.23943862652695191,
+          "weighted_pearson": -0.24369229049671565
+        },
+        "cost_burden|momentum": {
+          "pearson": -0.28880228857421725,
+          "spearman": -0.24838709677419354,
+          "weighted_pearson": 0.2887836528673417
+        },
+        "cost_burden|rs_universe": {
+          "pearson": -0.21245067917756272,
+          "spearman": -0.37540322580645163,
+          "weighted_pearson": 0.21243706280549493
+        },
+        "log_relvol|momentum": {
+          "pearson": -0.015503390647489299,
+          "spearman": 0.17646488371205996,
+          "weighted_pearson": -0.015497795332076486
+        },
+        "log_relvol|rs_universe": {
+          "pearson": -0.0013751842849995235,
+          "spearman": 0.04636528317140399,
+          "weighted_pearson": -0.0013491312159986965
+        },
+        "momentum|rs_universe": {
+          "pearson": 0.6034303526801114,
+          "spearman": 0.3286290322580645,
+          "weighted_pearson": 0.603403078422407
+        }
+      },
+      "identity_residuals": {
+        "rv30_minus_sqrt2_rv15_max_abs_bps": 1.0290448244631989e-06,
+        "momentum_minus_r5_max_abs": 0.0,
+        "cost_minus_spread_minus_50_max_abs_bps": 7.105427357601002e-15,
+        "rs_universe_minus_centered_r15_max_abs": 1.0000000000001327e-06,
+        "burden_minus_cost_over_rv30_max_abs": 4.529681043585754e-07
+      },
+      "relative_volume": {
+        "undefined": 23,
+        "zero": 4,
+        "positive": 4,
+        "log_factor_zero": 27,
+        "weighted_components_when_log_zero": [
+          -0.1711
+        ]
+      },
+      "ablation": {
+        "all_valid": {
+          "n": 31,
+          "baseline_top": [
+            "HYPE/USD",
+            "LINK/USD",
+            "TRUMP/USD",
+            "PEPE/USD",
+            "AAVE/USD"
+          ],
+          "drop": {
+            "acceleration": {
+              "top": [
+                "HYPE/USD",
+                "TRUMP/USD",
+                "LINK/USD",
+                "PEPE/USD",
+                "SKY/USD"
+              ],
+              "top1_changed": false,
+              "top_k_overlap": 4
+            },
+            "cost_burden": {
+              "top": [
+                "HYPE/USD",
+                "LINK/USD",
+                "BTC/USD",
+                "PEPE/USD",
+                "XRP/USD"
+              ],
+              "top1_changed": false,
+              "top_k_overlap": 3
+            },
+            "log_relvol": {
+              "top": [
+                "HYPE/USD",
+                "LINK/USD",
+                "TRUMP/USD",
+                "PEPE/USD",
+                "WIF/USD"
+              ],
+              "top1_changed": false,
+              "top_k_overlap": 4
+            },
+            "momentum": {
+              "top": [
+                "HYPE/USD",
+                "TRUMP/USD",
+                "LINK/USD",
+                "PEPE/USD",
+                "SKY/USD"
+              ],
+              "top1_changed": false,
+              "top_k_overlap": 4
+            },
+            "rs_universe": {
+              "top": [
+                "HYPE/USD",
+                "TRUMP/USD",
+                "LINK/USD",
+                "PEPE/USD",
+                "ONDO/USD"
+              ],
+              "top1_changed": false,
+              "top_k_overlap": 4
+            }
+          }
+        },
+        "research_setup_spread_liquidity": {
+          "n": 4,
+          "baseline_top": [
+            "LINK/USD",
+            "AAVE/USD",
+            "UNI/USD",
+            "ARB/USD"
+          ],
+          "drop": {
+            "acceleration": {
+              "top": [
+                "LINK/USD",
+                "AAVE/USD",
+                "UNI/USD",
+                "ARB/USD"
+              ],
+              "top1_changed": false,
+              "top_k_overlap": 4
+            },
+            "cost_burden": {
+              "top": [
+                "LINK/USD",
+                "AAVE/USD",
+                "UNI/USD",
+                "ARB/USD"
+              ],
+              "top1_changed": false,
+              "top_k_overlap": 4
+            },
+            "log_relvol": {
+              "top": [
+                "LINK/USD",
+                "UNI/USD",
+                "AAVE/USD",
+                "ARB/USD"
+              ],
+              "top1_changed": false,
+              "top_k_overlap": 4
+            },
+            "momentum": {
+              "top": [
+                "LINK/USD",
+                "AAVE/USD",
+                "ARB/USD",
+                "UNI/USD"
+              ],
+              "top1_changed": false,
+              "top_k_overlap": 4
+            },
+            "rs_universe": {
+              "top": [
+                "LINK/USD",
+                "AAVE/USD",
+                "UNI/USD",
+                "ARB/USD"
+              ],
+              "top1_changed": false,
+              "top_k_overlap": 4
+            }
+          }
+        }
+      },
+      "slot": 11,
+      "scan_sha256": "498cd860c3520d07241f3bf526449b48bdb269e2a56df9fd372164ecbe7ba98e"
+    }
+  ],
+  "pair_summary": {
+    "acceleration|cost_burden": {
+      "pearson_by_slot": [
+        -0.026093913765091528,
+        -0.21306147074164844,
+        -0.3344175042745105,
+        -0.1407406582671754
+      ],
+      "median_pearson": -0.17690106450441193,
+      "defined_slots": 4,
+      "abs_ge_0_8": 0
+    },
+    "acceleration|log_relvol": {
+      "pearson_by_slot": [
+        0.04540644378117891,
+        -0.10693307501164663,
+        -0.045653686332216434,
+        0.036062820500455936
+      ],
+      "median_pearson": -0.004795432915880249,
+      "defined_slots": 4,
+      "abs_ge_0_8": 0
+    },
+    "acceleration|momentum": {
+      "pearson_by_slot": [
+        0.7424703206322854,
+        0.7019633976188469,
+        0.8539588677398655,
+        0.6907477004914806
+      ],
+      "median_pearson": 0.7222168591255661,
+      "defined_slots": 4,
+      "abs_ge_0_8": 1
+    },
+    "acceleration|rs_universe": {
+      "pearson_by_slot": [
+        -0.22572770895174446,
+        0.021506060317466137,
+        -0.17886901677331826,
+        0.08328284091193679
+      ],
+      "median_pearson": -0.07868147822792607,
+      "defined_slots": 4,
+      "abs_ge_0_8": 0
+    },
+    "cost_burden|log_relvol": {
+      "pearson_by_slot": [
+        0.33051251641219564,
+        0.3720855048411509,
+        0.28561949655870805,
+        0.24369699918561818
+      ],
+      "median_pearson": 0.30806600648545185,
+      "defined_slots": 4,
+      "abs_ge_0_8": 0
+    },
+    "cost_burden|momentum": {
+      "pearson_by_slot": [
+        -0.16628332904388246,
+        -0.40080755405444496,
+        -0.4398718407582222,
+        -0.28880228857421725
+      ],
+      "median_pearson": -0.3448049213143311,
+      "defined_slots": 4,
+      "abs_ge_0_8": 0
+    },
+    "cost_burden|rs_universe": {
+      "pearson_by_slot": [
+        0.2352256483391994,
+        0.00329199368982899,
+        -0.027177600043003212,
+        -0.21245067917756272
+      ],
+      "median_pearson": -0.011942803176587111,
+      "defined_slots": 4,
+      "abs_ge_0_8": 0
+    },
+    "log_relvol|momentum": {
+      "pearson_by_slot": [
+        -0.05031634672603317,
+        -0.13941465397409739,
+        -0.10236113509305798,
+        -0.015503390647489299
+      ],
+      "median_pearson": -0.07633874090954558,
+      "defined_slots": 4,
+      "abs_ge_0_8": 0
+    },
+    "log_relvol|rs_universe": {
+      "pearson_by_slot": [
+        0.1727789918482768,
+        0.12664204526533618,
+        0.0957742297700892,
+        -0.0013751842849995235
+      ],
+      "median_pearson": 0.11120813751771269,
+      "defined_slots": 4,
+      "abs_ge_0_8": 0
+    },
+    "momentum|rs_universe": {
+      "pearson_by_slot": [
+        0.2706301301714473,
+        0.5587626537662157,
+        0.11961421568839328,
+        0.6034303526801114
+      ],
+      "median_pearson": 0.4146963919688315,
+      "defined_slots": 4,
+      "abs_ge_0_8": 0
+    }
+  },
+  "limitations": [
+    "Within-slot cross-sectional associations, not independent samples or predictive independence.",
+    "Rounded values; structural identities justified by radar definitions, residuals check consistency.",
+    "Research cohort excludes failed spread/liquidity and missing setups but includes cost-only failures; no execution eligibility.",
+    "Ablations are arithmetic diagnostics on unchanged populations and gates; no optimization, outcome comparison or recommendation to change weights.",
+    "Correlation does not identify causal or conditional independence; constant factors have undefined correlations."
+  ]
+}
