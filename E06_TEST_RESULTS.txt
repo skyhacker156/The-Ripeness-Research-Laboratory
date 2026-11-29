@@ -1,0 +1,20 @@
+Python Python 3.13.5
+Offline synthetic fixtures only; no market acquisition.
+test_abstain (test_rapid_prospective.Trial.test_abstain) ... ok
+test_blocked_revision (test_rapid_prospective.Trial.test_blocked_revision) ... ok
+test_budget (test_rapid_prospective.Trial.test_budget) ... ok
+test_clock_jump (test_rapid_prospective.Trial.test_clock_jump) ... ok
+test_early_outcome (test_rapid_prospective.Trial.test_early_outcome) ... ok
+test_identical_selection (test_rapid_prospective.Trial.test_identical_selection) ... ok
+test_late_plan (test_rapid_prospective.Trial.test_late_plan) ... ok
+test_missing_primary (test_rapid_prospective.Trial.test_missing_primary) ... ok
+test_no_replacement (test_rapid_prospective.Trial.test_no_replacement) ... ok
+test_synthetic_divergence (test_rapid_prospective.Trial.test_synthetic_divergence) ... ok
+test_uncommitted (test_rapid_prospective.Trial.test_uncommitted) ... ok
+test_wrong_commit (test_rapid_prospective.Trial.test_wrong_commit) ... ok
+test_wrong_provenance (test_rapid_prospective.Trial.test_wrong_provenance) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.073s
+
+OK

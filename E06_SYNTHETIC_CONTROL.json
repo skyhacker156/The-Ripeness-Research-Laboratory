@@ -1,0 +1,62 @@
+{
+  "classification": "SYNTHETIC CONTROL ONLY \u2014 NOT MARKET EVIDENCE",
+  "python": "3.13.5",
+  "result": {
+    "version": "SL-RP-002-E06-v0.1",
+    "trial_id": "trial",
+    "registration_sha256": "c7ad6067eade8354ebaf268a7785b49c21d5168c851508281fd1017fee866db3",
+    "plan_envelope_sha256": "ac8f726bd38dba4ee3d1a8204e4fd88625a2934e550b83545651f97829dce3ef",
+    "outcome_sha256": "1f5c581c06f2782c1fa3a76f1fd929853a709fdf10cc29a27798147062b05102",
+    "status": "OBSERVED",
+    "choices": {
+      "B": "A/USD",
+      "C": "B/USD"
+    },
+    "abstain_reason": null,
+    "arms": {
+      "B": {
+        "symbol": "A/USD",
+        "net_bps": {
+          "5": -10.0,
+          "15": -10.0,
+          "30": -10.0
+        },
+        "outcome_status": {
+          "5": "OBSERVED",
+          "15": "OBSERVED",
+          "30": "OBSERVED"
+        }
+      },
+      "C": {
+        "symbol": "B/USD",
+        "net_bps": {
+          "5": 30.0,
+          "15": 30.0,
+          "30": 30.0
+        },
+        "outcome_status": {
+          "5": "OBSERVED",
+          "15": "OBSERVED",
+          "30": "OBSERVED"
+        }
+      }
+    },
+    "C_minus_B_bps": {
+      "5": 40.0,
+      "15": 40.0,
+      "30": 40.0
+    },
+    "primary_15min_bps": 40.0,
+    "recorded_ns": "1798764362000000000",
+    "custody": "UNVERIFIED_EXTERNAL_RECEIPTS_REQUIRED",
+    "order_authority": "NONE",
+    "interpretation": "one descriptive hypothetical comparison; no predictive superiority or execution claim",
+    "record_sha256": "08cbaffa3e560711e44948b1f7a2f32692f7ae6fcd726b92f9be9a90a413e223"
+  },
+  "plan_choices": {
+    "B": "A/USD",
+    "C": "B/USD"
+  },
+  "prospective_market_trials": 0,
+  "expected_delta_bps": 40
+}
