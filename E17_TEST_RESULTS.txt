@@ -1,0 +1,17 @@
+test_archive (test_rapid_capacity.Tests.test_archive) ... ok
+test_boundary (test_rapid_capacity.Tests.test_boundary) ... ok
+test_entry_depth (test_rapid_capacity.Tests.test_entry_depth) ... ok
+test_equal_depth (test_rapid_capacity.Tests.test_equal_depth) ... ok
+test_exit_depth_in_entry_units (test_rapid_capacity.Tests.test_exit_depth_in_entry_units) ... ok
+test_interval (test_rapid_capacity.Tests.test_interval) ... ok
+test_invalid_entry (test_rapid_capacity.Tests.test_invalid_entry) ... ok
+test_inventory (test_rapid_capacity.Tests.test_inventory) ... ok
+test_missing_not_zero (test_rapid_capacity.Tests.test_missing_not_zero) ... ok
+test_roundtrip (test_rapid_capacity.Tests.test_roundtrip) ... ok
+test_spread (test_rapid_capacity.Tests.test_spread) ... ok
+test_stale_exit (test_rapid_capacity.Tests.test_stale_exit) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.020s
+
+OK
