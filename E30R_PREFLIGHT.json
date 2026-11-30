@@ -1,0 +1,771 @@
+{
+  "version": "E30-R-preflight-v1",
+  "classification": "COVERAGE_AND_EXPOSED_BASELINE_ONLY",
+  "baseline_sha256": "a0a1f0a60725cde7d6818a74dc53ed0b4ddb0ba20ca0f8a5dbba2f83d3cde67b",
+  "baseline_seal": "32062866a174ad7c3c6a59bfbacac4ed3801d199e04aee849bb4a6357cb32947",
+  "archives": [
+    "03140f3e0406a96c85936966627e3798e7a9bde09ded63c86e700a061897df28",
+    "ec6f722e03d5f63d8c86e3fede01fc3b377e6d3aeba5f3771d54211cf992cfd4"
+  ],
+  "primary_n": 47,
+  "secondary_n": 47,
+  "baseline_median": 0.47536287002390987,
+  "threshold": 0.23768143501195493,
+  "rows": [
+    {
+      "trial": "E22-001-20261130T003516Z",
+      "block": 0,
+      "t": 1783814400,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SOL/USD",
+        "XRP/USD"
+      ],
+      "pick": "ONDO/USD",
+      "secondary_coverage": true,
+      "baseline_delta": -0.08646928993002678
+    },
+    {
+      "trial": "E22-001-20261130T003516Z",
+      "block": 0,
+      "t": 1784563200,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SOL/USD",
+        "XRP/USD"
+      ],
+      "pick": "XRP/USD",
+      "secondary_coverage": true,
+      "baseline_delta": 0.538604931459382
+    },
+    {
+      "trial": "E22-001-20261130T003516Z",
+      "block": 0,
+      "t": 1785254400,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SOL/USD",
+        "XRP/USD"
+      ],
+      "pick": "BTC/USD",
+      "secondary_coverage": true,
+      "baseline_delta": 0.33133263830293247
+    },
+    {
+      "trial": "E22-001-20261130T003516Z",
+      "block": 0,
+      "t": 1785355200,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SOL/USD",
+        "XRP/USD"
+      ],
+      "pick": "ONDO/USD",
+      "secondary_coverage": true,
+      "baseline_delta": 0.7477673663875773
+    },
+    {
+      "trial": "E22-001-20261130T003516Z",
+      "block": 1,
+      "t": 1787155200,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "SOL/USD",
+      "secondary_coverage": true,
+      "baseline_delta": -0.3215844343828157
+    },
+    {
+      "trial": "E22-001-20261130T003516Z",
+      "block": 1,
+      "t": 1787227200,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "TRUMP/USD",
+      "secondary_coverage": true,
+      "baseline_delta": -2.0746838802394585
+    },
+    {
+      "trial": "E22-001-20261130T003516Z",
+      "block": 1,
+      "t": 1787241600,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "SOL/USD",
+      "secondary_coverage": true,
+      "baseline_delta": 1.4627911334741368
+    },
+    {
+      "trial": "E22-001-20261130T003516Z",
+      "block": 1,
+      "t": 1787299200,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "ETH/USD",
+      "secondary_coverage": true,
+      "baseline_delta": -1.6605003652192225
+    },
+    {
+      "trial": "E22-001-20261130T003516Z",
+      "block": 1,
+      "t": 1787313600,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "XRP/USD",
+      "secondary_coverage": true,
+      "baseline_delta": 0.47536287002390987
+    },
+    {
+      "trial": "E22-001-20261130T003516Z",
+      "block": 1,
+      "t": 1787356800,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SKY/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "TRUMP/USD",
+      "secondary_coverage": true,
+      "baseline_delta": 55.648691089250725
+    },
+    {
+      "trial": "E22-001-20261130T003516Z",
+      "block": 1,
+      "t": 1787371200,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SKY/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "SKY/USD",
+      "secondary_coverage": true,
+      "baseline_delta": 0.3469190011385024
+    },
+    {
+      "trial": "E22-001-20261130T003516Z",
+      "block": 2,
+      "t": 1787457600,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "TRUMP/USD",
+      "secondary_coverage": true,
+      "baseline_delta": 11.806766219776291
+    },
+    {
+      "trial": "E22-001-20261130T003516Z",
+      "block": 2,
+      "t": 1787486400,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "ONDO/USD",
+      "secondary_coverage": true,
+      "baseline_delta": 3.105448111425113
+    },
+    {
+      "trial": "E22-001-20261130T003516Z",
+      "block": 2,
+      "t": 1787500800,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "XRP/USD",
+      "secondary_coverage": true,
+      "baseline_delta": 0.3986097258688399
+    },
+    {
+      "trial": "E22-001-20261130T003516Z",
+      "block": 2,
+      "t": 1787572800,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "XRP/USD",
+      "secondary_coverage": true,
+      "baseline_delta": 0.608758549255603
+    },
+    {
+      "trial": "E22-001-20261130T003516Z",
+      "block": 2,
+      "t": 1787587200,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SKY/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "SKY/USD",
+      "secondary_coverage": true,
+      "baseline_delta": -1.873640093332773
+    },
+    {
+      "trial": "E22-001-20261130T003516Z",
+      "block": 2,
+      "t": 1787630400,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "TRUMP/USD",
+      "secondary_coverage": true,
+      "baseline_delta": 0.3563890514502708
+    },
+    {
+      "trial": "E22-001-20261130T003516Z",
+      "block": 2,
+      "t": 1787644800,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "ONDO/USD",
+      "secondary_coverage": true,
+      "baseline_delta": -0.280466032984791
+    },
+    {
+      "trial": "E22-001-20261130T003516Z",
+      "block": 2,
+      "t": 1787760000,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "TRUMP/USD",
+      "secondary_coverage": true,
+      "baseline_delta": 2.123316757635935
+    },
+    {
+      "trial": "E22-001-20261130T003516Z",
+      "block": 2,
+      "t": 1787788800,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "BTC/USD",
+      "secondary_coverage": true,
+      "baseline_delta": 1.4128555411858925
+    },
+    {
+      "trial": "E22-001-20261130T003516Z",
+      "block": 2,
+      "t": 1787932800,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "TRUMP/USD",
+      "secondary_coverage": true,
+      "baseline_delta": -3.7466554683109283
+    },
+    {
+      "trial": "E22-001-20261130T003516Z",
+      "block": 2,
+      "t": 1788134400,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "TRUMP/USD",
+      "secondary_coverage": true,
+      "baseline_delta": 1.3411735462037417
+    },
+    {
+      "trial": "E22-001-20261130T003516Z",
+      "block": 2,
+      "t": 1788451200,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "TRUMP/USD",
+      "secondary_coverage": true,
+      "baseline_delta": 0.5366670145508677
+    },
+    {
+      "trial": "E22-001-20261130T003516Z",
+      "block": 2,
+      "t": 1788796800,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "ONDO/USD",
+      "secondary_coverage": true,
+      "baseline_delta": 1.7069595034616027
+    },
+    {
+      "trial": "E22-001-20261130T003516Z",
+      "block": 2,
+      "t": 1788969600,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "TRUMP/USD",
+      "secondary_coverage": true,
+      "baseline_delta": -1.212493472312465
+    },
+    {
+      "trial": "E22-001-20261130T003516Z",
+      "block": 2,
+      "t": 1789142400,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "TRUMP/USD",
+      "secondary_coverage": true,
+      "baseline_delta": 0.20101641188408337
+    },
+    {
+      "trial": "E22-001-20261130T003516Z",
+      "block": 3,
+      "t": 1789603200,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "BTC/USD",
+      "secondary_coverage": true,
+      "baseline_delta": -0.5202630051364732
+    },
+    {
+      "trial": "E22-001-20261130T003516Z",
+      "block": 3,
+      "t": 1789747200,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SKY/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "XRP/USD",
+      "secondary_coverage": true,
+      "baseline_delta": 1.4135837923795025
+    },
+    {
+      "trial": "E22-001-20261130T003516Z",
+      "block": 3,
+      "t": 1790006400,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "ONDO/USD",
+      "secondary_coverage": true,
+      "baseline_delta": -0.1016345149525949
+    },
+    {
+      "trial": "E22-001-20261130T003516Z",
+      "block": 3,
+      "t": 1790035200,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "XRP/USD",
+      "secondary_coverage": true,
+      "baseline_delta": 0.665001029281981
+    },
+    {
+      "trial": "E22-001-20261130T003516Z",
+      "block": 3,
+      "t": 1790164800,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SKY/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "ONDO/USD",
+      "secondary_coverage": true,
+      "baseline_delta": -2.411827047159882
+    },
+    {
+      "trial": "E22-001-20261130T003516Z",
+      "block": 3,
+      "t": 1790179200,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SKY/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "SKY/USD",
+      "secondary_coverage": true,
+      "baseline_delta": -5.485103033180234
+    },
+    {
+      "trial": "E22-001-20261130T003516Z",
+      "block": 3,
+      "t": 1790265600,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "BTC/USD",
+      "secondary_coverage": true,
+      "baseline_delta": -0.8590778308509377
+    },
+    {
+      "trial": "E22-001-20261130T003516Z",
+      "block": 3,
+      "t": 1790337600,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "ONDO/USD",
+      "secondary_coverage": true,
+      "baseline_delta": -0.32139508304057385
+    },
+    {
+      "trial": "E22-001-20261130T003516Z",
+      "block": 3,
+      "t": 1790352000,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "ONDO/USD",
+      "secondary_coverage": true,
+      "baseline_delta": 1.68954127181013
+    },
+    {
+      "trial": "E22-001-20261130T003516Z",
+      "block": 3,
+      "t": 1790496000,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "BTC/USD",
+      "secondary_coverage": true,
+      "baseline_delta": 0.23489635836141376
+    },
+    {
+      "trial": "E22-001-20261130T003516Z",
+      "block": 3,
+      "t": 1790625600,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "TRUMP/USD",
+      "secondary_coverage": true,
+      "baseline_delta": 1.2457829622488703
+    },
+    {
+      "trial": "E22-001-20261130T003516Z",
+      "block": 3,
+      "t": 1790697600,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SKY/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "ONDO/USD",
+      "secondary_coverage": true,
+      "baseline_delta": 1.659203216182266
+    },
+    {
+      "trial": "E22-001-20261130T003516Z",
+      "block": 3,
+      "t": 1790841600,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "TRUMP/USD",
+      "secondary_coverage": true,
+      "baseline_delta": 0.8389114871115322
+    },
+    {
+      "trial": "E21-001-20261130T002517Z",
+      "block": 0,
+      "t": 1791475200,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "ONDO/USD",
+      "secondary_coverage": true,
+      "baseline_delta": 11.782560974594587
+    },
+    {
+      "trial": "E21-001-20261130T002517Z",
+      "block": 0,
+      "t": 1791547200,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "ETH/USD",
+      "secondary_coverage": true,
+      "baseline_delta": 0.5744239574710179
+    },
+    {
+      "trial": "E21-001-20261130T002517Z",
+      "block": 1,
+      "t": 1791734400,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "BTC/USD",
+      "secondary_coverage": true,
+      "baseline_delta": -0.3858607602223423
+    },
+    {
+      "trial": "E21-001-20261130T002517Z",
+      "block": 1,
+      "t": 1791892800,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "TRUMP/USD",
+      "secondary_coverage": true,
+      "baseline_delta": 1.7577146684239155
+    },
+    {
+      "trial": "E21-001-20261130T002517Z",
+      "block": 1,
+      "t": 1792166400,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "SOL/USD",
+      "secondary_coverage": true,
+      "baseline_delta": 0.4231342448374753
+    },
+    {
+      "trial": "E21-001-20261130T002517Z",
+      "block": 2,
+      "t": 1792353600,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "ONDO/USD",
+      "secondary_coverage": true,
+      "baseline_delta": 1.9856100638447662
+    },
+    {
+      "trial": "E21-001-20261130T002517Z",
+      "block": 2,
+      "t": 1792512000,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SOL/USD",
+        "TRUMP/USD",
+        "XRP/USD"
+      ],
+      "pick": "ONDO/USD",
+      "secondary_coverage": true,
+      "baseline_delta": 1.3522898580522191
+    },
+    {
+      "trial": "E21-001-20261130T002517Z",
+      "block": 2,
+      "t": 1792857600,
+      "eligible": [
+        "BTC/USD",
+        "ETH/USD",
+        "ONDO/USD",
+        "SOL/USD",
+        "XRP/USD"
+      ],
+      "pick": "ETH/USD",
+      "secondary_coverage": true,
+      "baseline_delta": 0.24254626946360391
+    }
+  ],
+  "record_sha256": "6e7c42ee0891d27bbfbf9f3215ca57e181935346ca48a2bf5209f51579ec59d5"
+}

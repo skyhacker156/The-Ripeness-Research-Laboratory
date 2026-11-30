@@ -1,0 +1,13 @@
+test_clearance (test_e30r.Tests.test_clearance) ... ok
+test_cost (test_e30r.Tests.test_cost) ... ok
+test_coverage (test_e30r.Tests.test_coverage) ... ok
+test_existing_output (test_e30r.Tests.test_existing_output) ... ok
+test_preflight_mismatch (test_e30r.Tests.test_preflight_mismatch) ... ok
+test_threshold (test_e30r.Tests.test_threshold) ... ok
+test_ties (test_e30r.Tests.test_ties) ... ok
+test_uniform (test_e30r.Tests.test_uniform) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.046s
+
+OK

@@ -1,19 +1,6 @@
-# Ripeness lab | SL-RP-001 v0.1
+# Ripeness Research Laboratory | corrective status candidate
+Research only; no acquisition or order authority. The original RP-001 protocol and pinned ripeness.py remain unchanged. See PROTOCOL.md for historical operating procedure, not current permission to run prospective sessions. See EXPERIMENT_LOG.md, SL-RP-002-F01.md, GATE_ANSWER.md and PILOT_DISAGREEMENT.md for current disposition.
 
-Unzip outside Sentinel_EAR (e.g. `$HOME\sentinel_ripeness_lab`). Python 3.12 standard library only; run with `py -3.12 -B` on Windows. No network or trading calls.
+The repository contains offline analysis of previously acquired evidence. Live read-only sessions and retrospective retrievals have occurred; later local research controllers include public historical network retrieval. No actual trading or repeatable net economic edge established. E06-001 unavailable, E06-002 abstained, E11 retrospective retrieval, E16 descriptive cross-venue acquisition. E17 requires original E16 source/protocol missing at audited snapshot; do not treat it as reproducible from that snapshot. E18–E22 are recorded in the experiment log. No acquisition until gate applicability and closure are resolved and founder authorization is documented.
 
-Read PROTOCOL.md. Before collecting fresh data, choose and record session schedule and adopt the exact candidate hashes. Run `py -3.12 -B -m unittest -v test_ripeness` (the two archive tests skip unless your original archives are in the parent folder). The included discovery replay files were generated using the original uploaded archives. No market archives are redistributed.
-
-Immediately after a fresh unchanged read-only observation finishes, set `$obs` to its exact folder and from this lab folder run:
-
-```powershell
-py -3.12 -B ripeness.py plan --scans "$obs" --out plan_001.json
-```
-
-Preserve/send the plan hash and JSON for independent receipt before its deadline. If it refuses or abstains, record the session; do not replace the attempt. Later, after final decision deadline plus 30 minutes, use existing EAR `preflight outcomes --scan-report "$obs\observation_11_scan_report.json" --live-read-only --out <separate folder>` from the approved EAR harness; separate authorization required. Use exact resulting output directory as `$forward`:
-
-```powershell
-py -3.12 -B ripeness.py score --plan plan_001.json --outcomes "$forward" --out result_001.json
-```
-
-Never overwrite plans/results. Keep failed attempts and all evidence. Replay already seen data only with `--discovery`. The tool is a preliminary research utility, tested on the uploaded report schema and a few unit falsifiers, not a hardened auditor. It does not enforce the 30-attempt schedule, verify source authenticity, or provide independent timestamping. No future evaluation has occurred.
+Install Python 3.12; run offline tests only. Verify exact source bytes with WINDOWS_VERIFY.ps1 from a fresh clone after the proposed .gitattributes is committed. Windows fresh-clone verification pending. No edits to frozen pinned files. Preserve all evidence and failures; no overwrite, no raw evidence publication without explicit approval. Public register receipts are separate from Git history. No new per-member data publication pending founder decision.
