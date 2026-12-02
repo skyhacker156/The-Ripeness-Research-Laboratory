@@ -1,0 +1,38 @@
+{
+  "E15": {
+    "claim_basis": "COMPUTED from DOCUMENTED aggregate counts",
+    "comment_id": 7264442297,
+    "difference_percentage_points": "85.75",
+    "positive_volume_minutes": {
+      "Alpaca": 793,
+      "Coinbase": 9467
+    },
+    "positive_volume_pct": {
+      "Alpaca": "7.84",
+      "Coinbase": "93.59"
+    },
+    "reported_denominator_each": 10115,
+    "source": "https://github.com/skyhacker156/The-Ripeness-Research-Laboratory/issues/1#issuecomment-7264442297"
+  },
+  "E17": {
+    "btc_usd_status_counts_by_usd_notional": {
+      "100": {
+        "ENTRY_DEPTH": 11
+      },
+      "150": {
+        "ENTRY_DEPTH": 11
+      },
+      "25": {
+        "OBSERVED_PROXY": 11
+      },
+      "50": {
+        "OBSERVED_PROXY": 11
+      }
+    },
+    "claim_basis": "COMPUTED on published derived rows",
+    "limitations": "Repeated and overlapping windows at four sizes, no source archive",
+    "sha256": "1abc94993bb3841a4ac3c835025904e5eab0fead97c0cb4e39f6eb45d5a7fc89",
+    "source": "E17_DISCOVERY_RESULT.json"
+  },
+  "scope": "descriptive coverage arithmetic and published E17 row counts"
+}

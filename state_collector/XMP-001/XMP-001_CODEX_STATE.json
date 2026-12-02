@@ -1,0 +1,53 @@
+{
+  "dispatch": "XMP-001",
+  "participant": "Codex",
+  "role": "Bounded research feasibility review",
+  "activation": "NONE",
+  "timestamp_utc": "2026-12-02T02:28:32Z",
+  "disposition": "INSUFFICIENT EVIDENCE",
+  "baseline_commit": "97b03da01eb018e1640dc9c39cf2d3fbb3c5e19e",
+  "source_commits": {
+    "ripeness_main": "97b03da01eb018e1640dc9c39cf2d3fbb3c5e19e",
+    "EAR_main": "49b9715fde2775fcf2ef51d81892c44a04d0056a",
+    "EAR_reviewed_implementation": "9b2b5a4fbb2d027546968d3436a61bb2b8b5fe65",
+    "CSL_feasibility_records": "86428ae6b0c9b0d5bec01e75e49ab2a9745358bc",
+    "EAR0024_independent_baseline_only": "152cc0130301daeb89fd04e238bcfac265a91db1"
+  },
+  "public_receipts": {
+    "E15": {
+      "comment_id": 7264442297,
+      "reported_seal": "6288a27188753adda26cb207780c73df4fe3820bd07b63f2adc687619c268a65"
+    },
+    "E16": {
+      "comment_id": 7264740690,
+      "reported_seal": "081f4a0f7ff022d875a7e0ce2aae3f1743c42aca023c9c07d4caee534fd2693a"
+    }
+  },
+  "evidence_classifications": {
+    "receipts_and_csl_metrics": "DOCUMENTED, raw not inspected",
+    "inventory_checks": "COMPUTED from aggregate receipt counts and published derived E17 rows",
+    "original_cross_currency_discrepancy": "UNVERIFIED; not located",
+    "proposed_panel": "DERIVED planning estimate",
+    "H1_H2_H3_H4": "NOT EVALUATED"
+  },
+  "offline_verification": {
+    "command": "python3 -B state_collector/XMP-001/xmp_inventory_checks.py",
+    "expected": "byte match against XMP-001_INVENTORY_CHECKS.json",
+    "scope": "coverage arithmetic and derived row statuses only"
+  },
+  "next_action": "Founder or GPT supplies existing private E15/E16 or discrepancy locator and manifest. Review additional bounded archival slice only if existing data fails the inventory.",
+  "priority_override": {
+    "dispatch": "EAR-0024",
+    "corrected_pin_seen": null,
+    "action": "Suspend XMP on publication and resume EAR closure verification."
+  },
+  "artifacts": [
+    "state_collector/XMP-001/XMP-001_CODEX_RETURN.md",
+    "state_collector/XMP-001/XMP-001_CODEX_STATE.json",
+    "state_collector/XMP-001/XMP-001_DATA_INVENTORY.md",
+    "state_collector/XMP-001/XMP-001_EXPERIMENT_PROPOSAL.md",
+    "state_collector/XMP-001/xmp_inventory_checks.py",
+    "state_collector/XMP-001/XMP-001_INVENTORY_CHECKS.json",
+    "state_collector/XMP-001/SHA256SUMS.txt"
+  ]
+}
