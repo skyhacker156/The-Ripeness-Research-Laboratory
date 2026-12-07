@@ -1,0 +1,150 @@
+{
+ "by_arm": {
+  "A_constant": "STOP",
+  "B_btc": "STOP"
+ },
+ "cost_model_changed_verdict": false,
+ "experiment": "HFX-001",
+ "horizons": {
+  "1h": {
+   "cells": {
+    "all": {
+     "A_constant": {
+      "capture": "2.6933",
+      "pass": false
+     },
+     "B_btc": {
+      "capture": "1.8734",
+      "pass": false
+     },
+     "fee_0": {
+      "capture": "0.0951",
+      "pass": true
+     },
+     "fee_20": {
+      "capture": "0.8064",
+      "pass": false
+     },
+     "mean_abs_bp": "28.12"
+    },
+    "top": {
+     "A_constant": {
+      "capture": "0.6925",
+      "pass": false
+     },
+     "B_btc": {
+      "capture": "0.4817",
+      "pass": false
+     },
+     "fee_0": {
+      "capture": "0.0245",
+      "pass": true
+     },
+     "fee_20": {
+      "capture": "0.2073",
+      "pass": false
+     },
+     "mean_abs_bp": "109.36"
+    }
+   },
+   "expected": 2160,
+   "top_count": 216,
+   "valid": 2157
+  },
+  "24h": {
+   "cells": {
+    "all": {
+     "A_constant": {
+      "capture": "0.5240",
+      "pass": false
+     },
+     "B_btc": {
+      "capture": "0.3645",
+      "pass": false
+     },
+     "fee_0": {
+      "capture": "0.0185",
+      "pass": true
+     },
+     "fee_20": {
+      "capture": "0.1569",
+      "pass": false
+     },
+     "mean_abs_bp": "144.52"
+    },
+    "top": {
+     "A_constant": {
+      "capture": "0.1452",
+      "pass": false
+     },
+     "B_btc": {
+      "capture": "0.1010",
+      "pass": false
+     },
+     "fee_0": {
+      "capture": "0.0051",
+      "pass": true
+     },
+     "fee_20": {
+      "capture": "0.0435",
+      "pass": true
+     },
+     "mean_abs_bp": "521.62"
+    }
+   },
+   "expected": 90,
+   "top_count": 9,
+   "valid": 90
+  },
+  "4h": {
+   "cells": {
+    "all": {
+     "A_constant": {
+      "capture": "1.3598",
+      "pass": false
+     },
+     "B_btc": {
+      "capture": "0.9458",
+      "pass": false
+     },
+     "fee_0": {
+      "capture": "0.0480",
+      "pass": true
+     },
+     "fee_20": {
+      "capture": "0.4072",
+      "pass": false
+     },
+     "mean_abs_bp": "55.69"
+    },
+    "top": {
+     "A_constant": {
+      "capture": "0.3514",
+      "pass": false
+     },
+     "B_btc": {
+      "capture": "0.2445",
+      "pass": false
+     },
+     "fee_0": {
+      "capture": "0.0124",
+      "pass": true
+     },
+     "fee_20": {
+      "capture": "0.1052",
+      "pass": false
+     },
+     "mean_abs_bp": "215.48"
+    }
+   },
+   "expected": 540,
+   "top_count": 54,
+   "valid": 540
+  }
+ },
+ "protocol": "115570ed0d9ec555ef13bf43c318576f066969b3b9c7ff465c7b42e2cc3690f9",
+ "script": "e26678b0a2f14386e3eed0f00b9d84646e7bf70a0f8ea9aa96f393b1e66ad0b8",
+ "seal": "bbe6a85c958df8f52377f53c0370104d643671f50a97ab1cf04d8551837b74e5",
+ "status": "COMPLETE",
+ "verdict": "STOP"
+}
