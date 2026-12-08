@@ -29,7 +29,7 @@ Labels: **E** evidence, **I** inference, **H** hypothesis. Sources are numbered 
 
 ### Keeping to the plan: real problem, wrong tool
 
-**E4.** Among about 187,000 online currency traders, plans mostly cut losses before gains. Actual behavior did the reverse: after losses, traders most often moved their stop further away.
+**E4.** Among about 187,000 online traders, mainly in currencies, the most common plan (46%) was to cut losses sooner than gains. Actual behavior did the reverse: after losses, traders most often moved their stop further away.
 
 **E5.** In a lab experiment, automatic sell orders significantly reduced the habit of holding losers and selling winners. **A reminder of the trader's own plan did not.**
 
